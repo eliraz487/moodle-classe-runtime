@@ -1,0 +1,1332 @@
+{
+  "schemaVersion": 1,
+  "project": "classe-automation",
+  "sourceBaseCommit": "9e39fff96f160d2517d52c6c114913a51f8169b0",
+  "files": [
+    {
+      "path": ".env.example",
+      "size": 206,
+      "sha256": "1443681a0f6e62208a4215ba7e5be4fe7d5acc4cd5df7f2d898452b2e97d750b"
+    },
+    {
+      "path": ".gitignore",
+      "size": 704,
+      "sha256": "624881fa48a191005bb615f50ba39793f41217c9bb03990291eb7e100bc88ee3"
+    },
+    {
+      "path": "client/.dockerignore",
+      "size": 27,
+      "sha256": "1d7e82ea85af9600b4704704232f45c37cfdd49b7b85cd8e4cffcbdf51928518"
+    },
+    {
+      "path": "client/.env.example",
+      "size": 175,
+      "sha256": "85804664db27d876430f327c60d8ad46ae19c3161e0bc0a824892b049f770b99"
+    },
+    {
+      "path": "client/.gitignore",
+      "size": 312,
+      "sha256": "aa6f65bbc31974c468400afed1365df3d14cca7700af9fab0822dc782c4391c9"
+    },
+    {
+      "path": "client/Dockerfile",
+      "size": 455,
+      "sha256": "ab9cc1435e3522b5ac86edd4c8aac5cbf4f6ed1b74d1a83773d602427c47ad46"
+    },
+    {
+      "path": "client/README.md",
+      "size": 3913,
+      "sha256": "1d07e6799a0cfaf7f281fa2bfd15a29d6380a510740a78d0b8afc7ed5c7a997d"
+    },
+    {
+      "path": "client/eslint.config.js",
+      "size": 639,
+      "sha256": "74bcb49fec61d75ef30542fbfe41f2498961f72a028a827c2091622b06d6921e"
+    },
+    {
+      "path": "client/index.html",
+      "size": 501,
+      "sha256": "f94a603f9129e4fa3cba7a8ae5fd0a7a416b2cd820b1cada97059314633f2a1a"
+    },
+    {
+      "path": "client/nginx.conf.template",
+      "size": 545,
+      "sha256": "09077499952a6c6ca2b41ec83f94138044a4ed544063581cdab863f5765a1009"
+    },
+    {
+      "path": "client/package-lock.json",
+      "size": 173676,
+      "sha256": "d50bd1a9fbd7cfe21d83333553558391ee6911a6a3693e62ed88a8a1bc5d003e"
+    },
+    {
+      "path": "client/package.json",
+      "size": 1141,
+      "sha256": "5b2dacdc0042de3e5cb1bad76859abbee005f637d07c34fae66d8db10c206fcd"
+    },
+    {
+      "path": "client/public/editor-content.css",
+      "size": 586,
+      "sha256": "69a5a59dc1c2059835ff11b622508f9be4547b28c9ca493455b9a41778a4417c"
+    },
+    {
+      "path": "client/public/figma-docs/components-in-pages.html",
+      "size": 12308,
+      "sha256": "f0b0d9929cdfdb9dd2c4cf047a674f719697a74eb1c5a192ec22382fd1c214f2"
+    },
+    {
+      "path": "client/public/figma-docs/functional-spec.html",
+      "size": 5457,
+      "sha256": "286c4db66e88f076798b97a05e21e3aa0f6f36f6c0d1982c516667cc64dc5867"
+    },
+    {
+      "path": "client/public/figma-docs/screen-flow.html",
+      "size": 6289,
+      "sha256": "37c3ab2b045bb78f60ed5e72a05565ace770d6ceb4e896c34cbb5aeb6d9bba06"
+    },
+    {
+      "path": "client/public/figma-docs/styles.css",
+      "size": 7105,
+      "sha256": "62aa08d3300f25c252ee0a7a351c54de348ecc133e0d2c52e53bd9b97d493ee7"
+    },
+    {
+      "path": "client/public/preview-content.css",
+      "size": 1640,
+      "sha256": "aafac7055bd592814d9b86b4b9151e9f6c7a642328a28c1b5f3dc9fe4d10a8a2"
+    },
+    {
+      "path": "client/public/vite.svg",
+      "size": 1497,
+      "sha256": "4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb"
+    },
+    {
+      "path": "client/scripts/exportCsvBugs.ts",
+      "size": 10744,
+      "sha256": "d05b4e998c4b3bb99f1c440fab8c897d9b1335eede720f271e513a788f2be955"
+    },
+    {
+      "path": "client/src/App.tsx",
+      "size": 1727,
+      "sha256": "487126071d537c7f680ffe7af915711dc55c01337538c62062b52e93f2886efd"
+    },
+    {
+      "path": "client/src/assets/react.svg",
+      "size": 4126,
+      "sha256": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5"
+    },
+    {
+      "path": "client/src/components/automation/DebugPanel.tsx",
+      "size": 5711,
+      "sha256": "44f415ff9e1a32a600d28a319102a165add4e8b8fa97a3f42e7f5028cf85a6b9"
+    },
+    {
+      "path": "client/src/components/automation/MoodleImportGuide.tsx",
+      "size": 41515,
+      "sha256": "77f0d84946092e2b76ea9f2d4c00f69e22eefecbcade75a00190af4337395819"
+    },
+    {
+      "path": "client/src/components/editor/EmbeddedHtmlEditor.tsx",
+      "size": 2458,
+      "sha256": "c6d337b3af268db852b559d9875fb34534d9c8da1118b963521cff013ca4bb7f"
+    },
+    {
+      "path": "client/src/components/editor/ModuleXmlEditor.tsx",
+      "size": 10164,
+      "sha256": "85cf9fb63526877882da611546064624df7c29eaa9eba009d7feab5651743f0c"
+    },
+    {
+      "path": "client/src/components/editor/SplitXmlEditor.tsx",
+      "size": 7765,
+      "sha256": "a1634378d8ca4d4a4e80244e122b8f7bf171f278ec7fa4977f96aab105f2a0b3"
+    },
+    {
+      "path": "client/src/components/layout/Header.tsx",
+      "size": 2838,
+      "sha256": "3c05c464d2e25f51a0eb5ccd3da981a77f3741851be20bea50dad43485be14c7"
+    },
+    {
+      "path": "client/src/components/layout/Layout.tsx",
+      "size": 684,
+      "sha256": "c68d656c8543fbc3e7c58de6e9faef6711edc01094baefea3b5b17a60a3b7eaa"
+    },
+    {
+      "path": "client/src/components/layout/PageLayout.tsx",
+      "size": 3735,
+      "sha256": "d64395c091b79cabb0d4f1996625392bcb79a6f174673972aeb4c1c1b8193446"
+    },
+    {
+      "path": "client/src/components/preview/HtmlPreviewFrame.tsx",
+      "size": 1161,
+      "sha256": "87856a95847f852146abbfd28570e0cc39c5513c2b36c876c7ed49f3df7be7fa"
+    },
+    {
+      "path": "client/src/components/preview/ModuleQuestionsPreview.tsx",
+      "size": 5727,
+      "sha256": "8ef090f9a0f894f72e7e0609cfbf02d60b4be47b4202e711ebc99c08dff91e67"
+    },
+    {
+      "path": "client/src/components/preview/SplitPagesPreview.tsx",
+      "size": 5774,
+      "sha256": "37e7083e958ad5ce57ea588c8f79027ebc6e7d62ecf650bb580c4b510560225e"
+    },
+    {
+      "path": "client/src/components/preview/XmlPreview.tsx",
+      "size": 1230,
+      "sha256": "03d065891b1478b5a71e9ce6e9fe049211381bd3fd980b68f1b45dc78662cc45"
+    },
+    {
+      "path": "client/src/components/selection/LessonList.tsx",
+      "size": 6100,
+      "sha256": "4cb37b001d2a93a46ba75c5b459d98134af5c5bc05049b9849ecdab9c985a552"
+    },
+    {
+      "path": "client/src/components/selection/UnitSelector.tsx",
+      "size": 15610,
+      "sha256": "aa9697b04e98dd2c150674fcb0a4cb7f6073f381dfbea84f661a479d49f2ef4b"
+    },
+    {
+      "path": "client/src/contexts/AppProviders.tsx",
+      "size": 812,
+      "sha256": "fab8aaa2c1158f2cee87b6d2a86eb490bf91f2ca16cd2288c2fbdddba50a122f"
+    },
+    {
+      "path": "client/src/functions/api/datasetsApi.ts",
+      "size": 13918,
+      "sha256": "5a1249ecdf5f976bd4efc52426f93e795616d10de5f71d1a49771f1f97f7989f"
+    },
+    {
+      "path": "client/src/functions/api/externalApi.ts",
+      "size": 4639,
+      "sha256": "3dc2cd4262cd7d56379089a71f624e775bb023e277256dc29fe837f4c7aa3303"
+    },
+    {
+      "path": "client/src/functions/api/internalBaseUrl.ts",
+      "size": 97,
+      "sha256": "d58b3db0f7f2852b9f4c7932956e41276713844a6ad4018923802d5eeba61ce8"
+    },
+    {
+      "path": "client/src/functions/api/internalClients.ts",
+      "size": 369,
+      "sha256": "d1ce30bda9b3e98164b5121703ae1cc5c3e47a4082ee297c4c7f3a9ae56736ea"
+    },
+    {
+      "path": "client/src/functions/api/renderApi.ts",
+      "size": 21233,
+      "sha256": "dbef779500adf34e67d048fd7c5bd37a230ce2227cc95c693128ae6d5963dd06"
+    },
+    {
+      "path": "client/src/functions/automationPageMapping.ts",
+      "size": 4329,
+      "sha256": "5ec77820ae4497018acef09d5738c859c3c3184d9d09eba706ab27f6c7f6d03c"
+    },
+    {
+      "path": "client/src/functions/csvHierarchy.ts",
+      "size": 12845,
+      "sha256": "c3e4050f4c2a025d0db0cd7fa1661ef200215d3c8efe02d9a071885dcfce375a"
+    },
+    {
+      "path": "client/src/functions/lessonListSortAndFilter.ts",
+      "size": 2724,
+      "sha256": "7db90021f81e137703fa845ab55b2931f3130f040cf7e87cae9f992f73d3e968"
+    },
+    {
+      "path": "client/src/functions/listQuery.ts",
+      "size": 115,
+      "sha256": "d25aceb1133e7578e7b54a3283674603ec84f3acf9f3af89c3a72135a4b50629"
+    },
+    {
+      "path": "client/src/functions/listSortShared.ts",
+      "size": 2757,
+      "sha256": "00739b7c6b96cf9dff818b6ce0a431106148ff4c46f9d000a8b6e372421bfd0f"
+    },
+    {
+      "path": "client/src/functions/manualPayloadSource.ts",
+      "size": 6091,
+      "sha256": "bf25723347e432e7655499b1b656db349cf068d68bd9a36c79be76ba85146019"
+    },
+    {
+      "path": "client/src/functions/moduleXmlEditor.ts",
+      "size": 21889,
+      "sha256": "daf230b8939bcfea38822522ab3363a9c7657979a5e7179b9081728040a3590c"
+    },
+    {
+      "path": "client/src/functions/moodleWorksheetAutomation.ts",
+      "size": 6686,
+      "sha256": "898e1566fe5bb707f07642d87296c92bfc9d0a953745c86e501a0c7c9cce5db5"
+    },
+    {
+      "path": "client/src/functions/splitXml.ts",
+      "size": 3370,
+      "sha256": "d0d24af65bbfc47a5ade00b8e0ac441f103d4deb24b66cee23d32a0d9a0187af"
+    },
+    {
+      "path": "client/src/functions/taskListSortAndFilter.ts",
+      "size": 1709,
+      "sha256": "d32192329a5e88f2d986b59a605f24c000affb235dbd564d3409c4fd5c58c605"
+    },
+    {
+      "path": "client/src/functions/taskPayload.ts",
+      "size": 2387,
+      "sha256": "311562f58ab2fc507d8eb4f2d2d63dd2bf6243ecdbc4c0a3fd3514cc29e3224a"
+    },
+    {
+      "path": "client/src/functions/unitListSortAndFilter.ts",
+      "size": 1455,
+      "sha256": "40306ede4dd6decaac0c9223e15c471d9df12731af05cc530fcf5e67ac43beef"
+    },
+    {
+      "path": "client/src/functions/widgetTypeLabel.ts",
+      "size": 1168,
+      "sha256": "f93f6476c30b836758d7bd532d3482125aaf575f1143d96fc58b4eb09daa2e85"
+    },
+    {
+      "path": "client/src/hooks/data/queryClient.ts",
+      "size": 288,
+      "sha256": "4b6ec573cab271ec742bfce3b0bcb2f8525707b2f5d740494a07933ba9853b1e"
+    },
+    {
+      "path": "client/src/hooks/data/queryKeys.ts",
+      "size": 1292,
+      "sha256": "cb8eb6fabe7f9eaa15bf2241c6c00362091c107c0fd97f7ba8bfb2fef7ae4317"
+    },
+    {
+      "path": "client/src/hooks/data/useDatasets.ts",
+      "size": 4987,
+      "sha256": "b5ac57dcd281aa255d3802624c9fcbe3ae0563cb1a8f3853bb5792c79981064e"
+    },
+    {
+      "path": "client/src/hooks/data/useRender.ts",
+      "size": 1951,
+      "sha256": "d27ece5d47ede46bc0d9dc46543665dc4fae63ceb4fbb89808b3aa74556f2645"
+    },
+    {
+      "path": "client/src/hooks/useAutomationPage.ts",
+      "size": 12316,
+      "sha256": "a5d2409399a2d6484e35f58ccc1573c2999d4bcae13d23433ba425323e755677"
+    },
+    {
+      "path": "client/src/main.tsx",
+      "size": 377,
+      "sha256": "c8021c736dbdc072013f8606400ab473d9ae88c44b4802856afe5ec1763bdc64"
+    },
+    {
+      "path": "client/src/pages/AutomationPage.tsx",
+      "size": 58047,
+      "sha256": "2456cf62bf9086db5d189c761d3ff03acd1032c1e022062932b183cf49afbc1f"
+    },
+    {
+      "path": "client/src/pages/DatasetsPage.tsx",
+      "size": 9804,
+      "sha256": "4d9bc01f3508f90f66f6265c2bbf00f2f608b19f71e9cef63b4e8c0d57aa4b45"
+    },
+    {
+      "path": "client/src/pages/LessonsPage.tsx",
+      "size": 6338,
+      "sha256": "f0ff2130fae6d405babfe86ddf3515e96bba17bc8b7273cc89af922fe880abf2"
+    },
+    {
+      "path": "client/src/pages/TasksPage.tsx",
+      "size": 12302,
+      "sha256": "068d661e9f284ce16930a6afe5dcee5c6273d3ca23b765034851e3c6da1721bf"
+    },
+    {
+      "path": "client/src/pages/UnitsPage.tsx",
+      "size": 4299,
+      "sha256": "b2f9c546b8d6d9e2cf504ea16dfde290050a34c29235e0d366fb4d2ec0416f46"
+    },
+    {
+      "path": "client/src/scss/base/_base.scss",
+      "size": 1052,
+      "sha256": "77c8f21fa6136835de89f364f0d86638ec77f672cc862216cda25d512dc98bb1"
+    },
+    {
+      "path": "client/src/scss/base/_typography.scss",
+      "size": 106,
+      "sha256": "5e4ae8c4439e1a372fc17e7bf67049a0296297eab5be951affec0157952e3cde"
+    },
+    {
+      "path": "client/src/scss/components/_shared.scss",
+      "size": 2608,
+      "sha256": "683d44c9977b45814e7968ba6b228ed2e9e0de41b2ace93d03279a0bd995821e"
+    },
+    {
+      "path": "client/src/scss/components/automation/_debug-panel.scss",
+      "size": 854,
+      "sha256": "7cbf949c4f9f14a3906ac2583e11b3e81f70e2a319986df810d837919aaf4a19"
+    },
+    {
+      "path": "client/src/scss/components/automation/_moodle-import-guide.scss",
+      "size": 8226,
+      "sha256": "7bb5cd6581bc141e538a4c294678555968a22b76350363d80372e9d8306a85fc"
+    },
+    {
+      "path": "client/src/scss/components/editor/_embedded-html-editor.scss",
+      "size": 109,
+      "sha256": "d55db7b117b755c2a6caaebc41a017030d75ceef58adbe101b1ac1ee064d0f99"
+    },
+    {
+      "path": "client/src/scss/components/editor/_module-xml-editor.scss",
+      "size": 5555,
+      "sha256": "f8638cf95f7e8e2a9c2d0c97075364ecb9712dbb429f80b51a253599532773be"
+    },
+    {
+      "path": "client/src/scss/components/editor/_split-xml-editor.scss",
+      "size": 4538,
+      "sha256": "a068c1aafbffd77854158704b222ffa2d228c4d6892d4d3bfd966abcb340348b"
+    },
+    {
+      "path": "client/src/scss/components/layout/_header.scss",
+      "size": 2000,
+      "sha256": "bd29730ebbf2148291674c757fca616615e8aab236bbd7f1cdd16cb2468fa197"
+    },
+    {
+      "path": "client/src/scss/components/layout/_layout.scss",
+      "size": 501,
+      "sha256": "7d825eaca055a9953bc13ae8775c7f5f288af932599c7e973c8678b84a6a4312"
+    },
+    {
+      "path": "client/src/scss/components/layout/_page-layout.scss",
+      "size": 4326,
+      "sha256": "53ac98499d6dbbce010815a7797579f29821a92c571770fe52549bcf0c946887"
+    },
+    {
+      "path": "client/src/scss/components/preview/_html-preview-frame.scss",
+      "size": 367,
+      "sha256": "36b69f63da55493f0d0793fa9f106daae771b0f23dc3808f57de51fa1c1962e2"
+    },
+    {
+      "path": "client/src/scss/components/preview/_module-questions-preview.scss",
+      "size": 3851,
+      "sha256": "ca68c7213028eeedf239522cf69c0ba057a49fb1e87c69ee0d413eb1e3daea0b"
+    },
+    {
+      "path": "client/src/scss/components/preview/_split-pages-preview.scss",
+      "size": 3501,
+      "sha256": "699869605c7bc52752bcad52d53a3954d039cc0c4e013e20f5d3e25d92c543e9"
+    },
+    {
+      "path": "client/src/scss/components/preview/_xml-preview.scss",
+      "size": 2005,
+      "sha256": "fffe207a02de6c644e9e75d40531fe009bd2113cfd560ec167b46d4143af8af9"
+    },
+    {
+      "path": "client/src/scss/components/selection/_lesson-list.scss",
+      "size": 4903,
+      "sha256": "5074a7426e58d3a88cab15246a430365b07d19d3c3557262ae8bdf8b3d886e9b"
+    },
+    {
+      "path": "client/src/scss/components/selection/_unit-selector.scss",
+      "size": 4851,
+      "sha256": "c6fca6fc0968ef7f7dda82e121ac89f8d8704c70e643601d24cc03962be96cd1"
+    },
+    {
+      "path": "client/src/scss/main.scss",
+      "size": 898,
+      "sha256": "0beb619aa80d9babb2f3e9e9faf3ba4db7cc690e9e8996942110b84e39be31c7"
+    },
+    {
+      "path": "client/src/scss/pages/_automation-page.scss",
+      "size": 33685,
+      "sha256": "3e4008f4f3f7b2e063ac1afba2cc647ea5af1ee4648e8473956ca6a1e6bfc899"
+    },
+    {
+      "path": "client/src/scss/pages/_datasets-page.scss",
+      "size": 5846,
+      "sha256": "88066e9f32bd146df0203d939ac85e1fea6133c387e097889accc88099dfe017"
+    },
+    {
+      "path": "client/src/scss/pages/_lessons-page.scss",
+      "size": 3594,
+      "sha256": "6d28a1f4702d2b15d0ac50eb224ea7edc4be642d1b05ebb99ce4656bb91040c2"
+    },
+    {
+      "path": "client/src/scss/pages/_tasks-page.scss",
+      "size": 8024,
+      "sha256": "75871029b76277e88c4274b12242c24f875c10ac1b4e92c5e044ed1dc1dc08d4"
+    },
+    {
+      "path": "client/src/scss/utilities/_functions.scss",
+      "size": 486,
+      "sha256": "5385e707caa4c5cedda9ff86616f6342521c8405ead8f0e51bb89ddb594dd444"
+    },
+    {
+      "path": "client/src/scss/utilities/_mixins.scss",
+      "size": 934,
+      "sha256": "3463fb285dde26973e9552aa7f1235ba2b12e18df4f46738ebc423de999f5b71"
+    },
+    {
+      "path": "client/src/scss/utilities/_variables.scss",
+      "size": 1650,
+      "sha256": "6588961cb535a49fa467361af774d4e719628ad96b9fea6a1670e27280f8841b"
+    },
+    {
+      "path": "client/src/types/domain.ts",
+      "size": 6020,
+      "sha256": "b5695af955c6ce00e4fe0ee4a9e56b3826e66658f966d1e9c81c026c595baf6d"
+    },
+    {
+      "path": "client/src/types/moduleEditor.ts",
+      "size": 803,
+      "sha256": "427f8f29ccf1e3188a83a5483e499503ebadbcc8057cb0645e0641971925a524"
+    },
+    {
+      "path": "client/src/vite-env.d.ts",
+      "size": 39,
+      "sha256": "424faf9241dd699dda995b367ed36665732da1e6ec1f33b2fd40394488ecac92"
+    },
+    {
+      "path": "client/tsconfig.app.json",
+      "size": 760,
+      "sha256": "185c585aa92b2cbe0df1918e999d9a6bc4fec6762a6d80de7d2d155d56369aed"
+    },
+    {
+      "path": "client/tsconfig.json",
+      "size": 126,
+      "sha256": "ad28d132ee48d6e23917cf5827cace785d0fc01a44ca68b0dda51cc8c3fd3f52"
+    },
+    {
+      "path": "client/tsconfig.node.json",
+      "size": 679,
+      "sha256": "a6d49d645590cac21c235a0548605d867321b2e1750e99176d2153d702dfa842"
+    },
+    {
+      "path": "client/vite.config.ts",
+      "size": 1538,
+      "sha256": "1d19a8d63e5f601d25731276d65300c890f1052171f580687274085700d2bc21"
+    },
+    {
+      "path": "scripts/Provision-ModuleSecrets.ps1",
+      "size": 6650,
+      "sha256": "39df7e99114d0cebde22dce0888ff6a62950a67a9586f42dbb3f2d244c98bb2a"
+    },
+    {
+      "path": "scripts/module-workspace.ps1",
+      "size": 16458,
+      "sha256": "782d9db406e1a4378bc2d29a893bd9c4837b1778a3b0442b03d76e50281ff03d"
+    },
+    {
+      "path": "scripts/portability/Export-ModuleInventory.ps1",
+      "size": 10776,
+      "sha256": "be609d92512e2f0bcf0155125e65d72f4ddfbba56491cae51f72ff4335ad3ed7"
+    },
+    {
+      "path": "scripts/portability/secret-transfer.mjs",
+      "size": 12406,
+      "sha256": "3a838829a6c98c023f7774f7939b5c3a16e99a35498ccf1fa0056787711170f8"
+    },
+    {
+      "path": "server/.dockerignore",
+      "size": 73,
+      "sha256": "0d306451ece11f95e14d5c6427e7e1c0a952b753e5b3fe97ee3483f091f583a9"
+    },
+    {
+      "path": "server/.env.example",
+      "size": 962,
+      "sha256": "4ea666c32090ad3a5bd8335fe987372a9c496265f5b1a8ef75193f59e3c9aafb"
+    },
+    {
+      "path": "server/.gitignore",
+      "size": 85,
+      "sha256": "890ba2ab1832d4a179ca30ba0a8a3f0bc22c0066c78a94ff0110fb9f19e1ad7c"
+    },
+    {
+      "path": "server/Dockerfile",
+      "size": 178,
+      "sha256": "a0ce9350a02663aefb4e9fe2962a03e874e6d87141a354397ad84d2a0e223b93"
+    },
+    {
+      "path": "server/README.md",
+      "size": 4629,
+      "sha256": "afc8ea176dc5e4a7e863cf6e090423e8a2b79e122268d7c0f7ee7f1b86225934"
+    },
+    {
+      "path": "server/docker-compose.yml",
+      "size": 1132,
+      "sha256": "fd366614465b6316df075037f169cc97a2f2f3c7beeb07521fff9e8455af9564"
+    },
+    {
+      "path": "server/package-lock.json",
+      "size": 163256,
+      "sha256": "24361a3180ded6b2fa4e73629ae0205c122590b1dff99fb0c9a204bf01edac24"
+    },
+    {
+      "path": "server/package.json",
+      "size": 2615,
+      "sha256": "65a913b6edc78ad582f16901e3b4182c882e3b8dbef0478cba6ec271fc66c861"
+    },
+    {
+      "path": "server/scripts/catalog/enrichCsvWithGenre.ts",
+      "size": 5725,
+      "sha256": "846116a9f6219e2bdfe0371162e372569050abd81742a45ca08ffd5cedec2b3d"
+    },
+    {
+      "path": "server/scripts/maintenance/README.md",
+      "size": 627,
+      "sha256": "9f3ba2b2a950146ccc5afa4ccf215d2c237f6bfe6f23096f3881b893d8b233af"
+    },
+    {
+      "path": "server/scripts/maintenance/clean-generated-output.mjs",
+      "size": 3709,
+      "sha256": "d3d17c2f14288a728ac24e562774550a5a8c2a8dcd2eb39629a0d5707aa2f30e"
+    },
+    {
+      "path": "server/scripts/mbz/buildLessonMbz.ts",
+      "size": 27290,
+      "sha256": "ccd9f6df4fdf263204070269f4beaa0443155f85d125a7387a412bba2465dc17"
+    },
+    {
+      "path": "server/scripts/qa/README.md",
+      "size": 2052,
+      "sha256": "4ecccbfdbb0ee3c03b27d7710134584817d64890feb2612de1d23d598390a251"
+    },
+    {
+      "path": "server/scripts/qa/add-safrutmm-works-to-my-units.ts",
+      "size": 4167,
+      "sha256": "57ffe505c4a543fe396cf51a0838b12b2591244f707d84c797caa1620315d2d2"
+    },
+    {
+      "path": "server/scripts/qa/assign-course-worksheet-grade-categories.mjs",
+      "size": 17784,
+      "sha256": "560eb46a6fc6af0529d2b383a6d24e71b9dc30a68c32a8e46c2d6acb95456d97"
+    },
+    {
+      "path": "server/scripts/qa/audit-classe-library-3-split.ts",
+      "size": 10385,
+      "sha256": "ae55f10a18d2f16644281093467cb5c2abd9a1b3df81a95fddbe142e107b90f1"
+    },
+    {
+      "path": "server/scripts/qa/audit-classe-uploads-rewrite.ts",
+      "size": 13097,
+      "sha256": "60c661f13e8401d8f053ca19a4ba97731d7512e4bd2f12d9acab810df57bc323"
+    },
+    {
+      "path": "server/scripts/qa/audit-genre-image-colors.ps1",
+      "size": 10654,
+      "sha256": "75bb6ed3175aaee2bc1c4f2e3140e8c17cf1ee5d55fdb638c5789ae17967fed1"
+    },
+    {
+      "path": "server/scripts/qa/audit-safrut5781-category-agents.mjs",
+      "size": 12000,
+      "sha256": "6fe671d5bcbd22c7f8e4ac5fbb461ff73f255ae050ea473cb2479b19803ad607"
+    },
+    {
+      "path": "server/scripts/qa/audit-safrut5781-content-page-gaps.mjs",
+      "size": 10060,
+      "sha256": "e6b3479e6278d4b880056b5df835e9f48d50c5e04faeebdcf528b0a15118310c"
+    },
+    {
+      "path": "server/scripts/qa/audit-tehila-topic-parity.mjs",
+      "size": 17111,
+      "sha256": "da0df84a41c2f7da3102a75548a6254fe3ebb6b2ff860890dc087ff4a1dc2dc0"
+    },
+    {
+      "path": "server/scripts/qa/audit-tehila-worksheet-deep-content.mjs",
+      "size": 24359,
+      "sha256": "861f21c68d12bbbecafe05e1ae4c9ead483d4aa5678cf2e1bc2aaf0c3eb37bab"
+    },
+    {
+      "path": "server/scripts/qa/build-safrut5781-source-map-from-batch-reports.mjs",
+      "size": 4118,
+      "sha256": "fc3b4cb0ef3c494452a6902e7df8ea28200eb1e57db2dd5ef219ece209c00ebc"
+    },
+    {
+      "path": "server/scripts/qa/clone-moodle-modules-via-sharing-cart.mjs",
+      "size": 13072,
+      "sha256": "b5e9611272ab1d022e30d0bc2337e0e76709d046fc9474bb01b249c449821c69"
+    },
+    {
+      "path": "server/scripts/qa/clone-reference-topic-modules.mjs",
+      "size": 19145,
+      "sha256": "b23aec06b07e52fc0b6802e9c36d1e3d6096e3303fe83d552748d50a03e63f03"
+    },
+    {
+      "path": "server/scripts/qa/compare-cluster-a-automation.ts",
+      "size": 20652,
+      "sha256": "0b93fa74ea533309c4855765695e1197ab3fabd3424e92ddede0d88c4b424286"
+    },
+    {
+      "path": "server/scripts/qa/compare-cluster-a-content-pages.ts",
+      "size": 12947,
+      "sha256": "b8ccc33e5a615481488b1a365024311e7d69e3ee8e2c45f86b40e68d59db4ed6"
+    },
+    {
+      "path": "server/scripts/qa/create-cluster-b-ineni-bernshtain-existing-topic.mjs",
+      "size": 24259,
+      "sha256": "cc210e7a644168c7596afc17626717599b390e3a4175a5a3f3fa72ed83e1406e"
+    },
+    {
+      "path": "server/scripts/qa/create-course-studentmanship-assignments.mjs",
+      "size": 28220,
+      "sha256": "fb77652dfad5754bad1f8db6eae85ee0d90c9c05ef3ab0d7b8ec663a2f0957d8"
+    },
+    {
+      "path": "server/scripts/qa/create-gaava-choice-demo.mjs",
+      "size": 9368,
+      "sha256": "07fde2ee358730237c30c0601b06419b4ac370ae1e15e4aa474affa4dae0f70f"
+    },
+    {
+      "path": "server/scripts/qa/create-safrut5781-content-book.mjs",
+      "size": 10928,
+      "sha256": "bae2042fe8715b8cc46506ac1a9046b5b4da14122530f08977b1318d375737be"
+    },
+    {
+      "path": "server/scripts/qa/create-yeshena-teacher-guide-book.mjs",
+      "size": 49099,
+      "sha256": "b2af67d6f1435fcc790461998fe1033ef726d7e8e4800aadbab7652a8a596717"
+    },
+    {
+      "path": "server/scripts/qa/delete-moodle-cluster-topics.mjs",
+      "size": 11725,
+      "sha256": "4d23fa5240f687ce6612b01f0ac41e7dafe6873dbd65d97f880b6821bf00f9ba"
+    },
+    {
+      "path": "server/scripts/qa/delete-moodle-cmids.mjs",
+      "size": 7097,
+      "sha256": "56ea1679c292b406e53d0a49086bb96eca328f37ef55b611e4fbeed8215e8164"
+    },
+    {
+      "path": "server/scripts/qa/delete-moodle-sections-by-id.mjs",
+      "size": 10413,
+      "sha256": "545118f1d52ee167edaf2493cf9beed099e42a713b3d4044bb9e0e55e3fe48f3"
+    },
+    {
+      "path": "server/scripts/qa/delete-moodle-sections-fast.mjs",
+      "size": 12697,
+      "sha256": "99523c1f16178dac97b067e96c0a2e6b20604cc66c3bc55a6e59aa8ae40d4170"
+    },
+    {
+      "path": "server/scripts/qa/export-safrutmm-works.ts",
+      "size": 8226,
+      "sha256": "2c4fc7638f7bbc61d644b82479c2595798b29e936b50eab6f8305231276d9079"
+    },
+    {
+      "path": "server/scripts/qa/fix-cluster-b-teacher-guide-source-lists.mjs",
+      "size": 26836,
+      "sha256": "c715fc3f59cee6f806b85a83eea7c4d0dfcc618614d1924a7bd3d06f6ef29c67"
+    },
+    {
+      "path": "server/scripts/qa/fix-course-book-gibberish-names.mjs",
+      "size": 14108,
+      "sha256": "2e58b0dd7cbb78718ab52e6ae6234b4e6b73e6b806e85dc891ff45646deccb11"
+    },
+    {
+      "path": "server/scripts/qa/fix-drama-worksheet-overall-feedback.mjs",
+      "size": 24367,
+      "sha256": "87116e6c4e7260dd69cfb1f9679a75132c277c97b91133a338962a52ffa507d0"
+    },
+    {
+      "path": "server/scripts/qa/fix-hidden-worksheet-content-list.mjs",
+      "size": 14794,
+      "sha256": "35ae5382085a8beb27b44d33577b53a6f75126f6d2138c63bd362516bf483919"
+    },
+    {
+      "path": "server/scripts/qa/fix-moodle-default-question-categories.mjs",
+      "size": 19399,
+      "sha256": "38ac8d12535fc8d84b5b816efb891b39ee861bf11e2ab546ff1b6163869b528a"
+    },
+    {
+      "path": "server/scripts/qa/fix-moodle-worksheet-content-assignments.mjs",
+      "size": 22159,
+      "sha256": "7260502483d9877394033907d7cb8020ac3a16ee65773b5cc7348a032f5bd0b5"
+    },
+    {
+      "path": "server/scripts/qa/fix-moodle-worksheet-equal-question-marks.mjs",
+      "size": 20603,
+      "sha256": "516ec5e53e6ff0f6e375cc8ba25f124e0e7209e5734963dbf52349419632d1c1"
+    },
+    {
+      "path": "server/scripts/qa/fix-moodle-worksheet-first-page-content-links.mjs",
+      "size": 26727,
+      "sha256": "1d2c217e19bb7566ce3713b02c04756200437f9691c0c7231b576dd079662efd"
+    },
+    {
+      "path": "server/scripts/qa/fix-moodle-worksheet-page-alignment.mjs",
+      "size": 30869,
+      "sha256": "7eec607e5526c9a00734e47101184946a259463d9454f6099c74988c9e85504c"
+    },
+    {
+      "path": "server/scripts/qa/fix-safrut5781-teacher-guide-description-pages.mjs",
+      "size": 14616,
+      "sha256": "dc85b7a445ecdd23a5e0ed866d0520c07c7c81b78d81697f40e09c08de902bf2"
+    },
+    {
+      "path": "server/scripts/qa/fix-shachyanim-teacher-guide-layout.mjs",
+      "size": 20331,
+      "sha256": "c8ffdf682277c5538c0f8bd35d727f3c390a85c1920c1f081d8f60d3b1916999"
+    },
+    {
+      "path": "server/scripts/qa/fix-tehila-activity-images-live.mjs",
+      "size": 30669,
+      "sha256": "a66af9fb8455ab4c14cfa7740cbe27b7f0678ed1b938e6572a40afbb46b2a141"
+    },
+    {
+      "path": "server/scripts/qa/fix-tehila-safrut5781-worksheet-settings.mjs",
+      "size": 19331,
+      "sha256": "3e3d0a59749e346bfe0c8a406794c3344837f387bf69977ea04fd3ccc211a24a"
+    },
+    {
+      "path": "server/scripts/qa/fix-tehila-section-labels-like-gava.mjs",
+      "size": 12357,
+      "sha256": "a096c5a1ed51e5e29d8a57c828e6bab0c08906f68a5635cf7d50f2024d019965"
+    },
+    {
+      "path": "server/scripts/qa/fix-tehila-special-activities.mjs",
+      "size": 76090,
+      "sha256": "c280e218c747b11c4995ab5e334cf6c0954e92bdf6e140ac3779ad062c0a0c40"
+    },
+    {
+      "path": "server/scripts/qa/fix-tehila-special-activity-settings-like-gava.mjs",
+      "size": 12602,
+      "sha256": "5bca293705812c1492ad6dae66ef73d1bbed01d05b84c113f43fd099376bc8e6"
+    },
+    {
+      "path": "server/scripts/qa/fix-tehila-topic-structure.mjs",
+      "size": 33147,
+      "sha256": "38fda54cbdfc34dd22f19c002fc669ac3682ae567b2a31f296591458ae63da27"
+    },
+    {
+      "path": "server/scripts/qa/inspect-moodle-module.mjs",
+      "size": 4461,
+      "sha256": "74e5e91ea2f5f1735968311e1bbd1237c04101e3798a21bfdf9a43fef03e8910"
+    },
+    {
+      "path": "server/scripts/qa/live-automation-preview.mjs",
+      "size": 4657,
+      "sha256": "e95a29ef56cc939b314b2c5cc40e500b66b10e5c99d82f6e175e08e00e06eac8"
+    },
+    {
+      "path": "server/scripts/qa/modernize-safrut5781-worksheet-content-pages.mjs",
+      "size": 36164,
+      "sha256": "8417814d06435310095559f46273434b76b5d63a9e478c5b9647e06d27033aa2"
+    },
+    {
+      "path": "server/scripts/qa/moodle-batch-cluster-units.mjs",
+      "size": 106618,
+      "sha256": "534ea79c1ccb7b6699b3ee2d4cf46bff671a185eebef31947d67c09deb6c6547"
+    },
+    {
+      "path": "server/scripts/qa/moodle-batch-hayim-lessons.mjs",
+      "size": 13264,
+      "sha256": "7275722d0496717fed0f35d3c402b0312b4b83a8061e25cb9e4a921e6d5d842a"
+    },
+    {
+      "path": "server/scripts/qa/moodle-edit-live-demo.mjs",
+      "size": 43795,
+      "sha256": "623ebbcf258a16e937ba693c8e787d5fd17fb9a5e0041525f7c903a059e60f1a"
+    },
+    {
+      "path": "server/scripts/qa/move-gaava-choice-activities.mjs",
+      "size": 8563,
+      "sha256": "40cae624d5f0b20397bc9d588012d4a677eaeedd0f11450587cbcfec0d710f01"
+    },
+    {
+      "path": "server/scripts/qa/navigation-10-agents.mjs",
+      "size": 22250,
+      "sha256": "9fbf43e657c5159f428fc5099c4032e222f2d9d957b91b08a7e5bfefa3c2d9de"
+    },
+    {
+      "path": "server/scripts/qa/prepare-teacher-guide-book-targets.mjs",
+      "size": 11320,
+      "sha256": "d4de7a17fc2f1598624ba6d2047b0b8c6ae708b5e8e5f988590fff350e89edac"
+    },
+    {
+      "path": "server/scripts/qa/refresh-gaava-content-names-typography.mjs",
+      "size": 14324,
+      "sha256": "5098b0130f925df1a229cf63a66244366e6de9ed4cd232dd003b5e45c24d55cd"
+    },
+    {
+      "path": "server/scripts/qa/refresh-safrut5781-content-page-design.mjs",
+      "size": 26159,
+      "sha256": "658519a5fb55f90367673f3a8997f01ad15082183d1df3d5bebb2cdc14089880"
+    },
+    {
+      "path": "server/scripts/qa/refresh-safrut5781-content-pages-from-report-fast.mjs",
+      "size": 11753,
+      "sha256": "a3e3694d0c5a8b2dda91bb6868442ffa43c8deea06f98433dd20bd82ca8c4497"
+    },
+    {
+      "path": "server/scripts/qa/refresh-safrut5781-content-pages-from-source-map.mjs",
+      "size": 18174,
+      "sha256": "9f2ae9250b439febbfbf1dbdddfcdf4cbf5489a80e26764f0ca2453e79f2429a"
+    },
+    {
+      "path": "server/scripts/qa/refresh-safrut5781-question-media-design.mjs",
+      "size": 16141,
+      "sha256": "d21861d09f857fec392663beadbc75b2bbfa50bb278c12e6a42f661b0ec5a146"
+    },
+    {
+      "path": "server/scripts/qa/refresh-tehila-content-pages-after-splitscreen-fix.mjs",
+      "size": 15752,
+      "sha256": "484f11f9c99d33793d7be42dd29920f15e0cb2b85ca5d988bb9cde0f5a1385d9"
+    },
+    {
+      "path": "server/scripts/qa/repair-cluster-b-ineni-legacy-style.mjs",
+      "size": 5533,
+      "sha256": "4857f7716278be908f5425736932afc1835198bbaea5df6efc454b0b30b2ec1a"
+    },
+    {
+      "path": "server/scripts/qa/repair-cluster-d-existing-topics.mjs",
+      "size": 24875,
+      "sha256": "079cdde4b19dfc737f9eed3625a71768eeb8d25a1cb4bdcd55ee33b93373856f"
+    },
+    {
+      "path": "server/scripts/qa/repair-safrut5781-activity-blocks.mjs",
+      "size": 26723,
+      "sha256": "c889a05c8252aabb2726543810abda29af083db0779f5911d3033157fe94eb8c"
+    },
+    {
+      "path": "server/scripts/qa/repair-safrut5781-misplaced-section-modules.mjs",
+      "size": 23129,
+      "sha256": "664aa70b85aeee8864bae1054ebdf028f37e3f7e768c77c13555c0eea9ac15be"
+    },
+    {
+      "path": "server/scripts/qa/repair-single-worksheet-sync.mjs",
+      "size": 5225,
+      "sha256": "69aca4184a1d860eac311ddf76e36126a426e82e90a955ad4d53bdfded325130"
+    },
+    {
+      "path": "server/scripts/qa/restore-moodle-recyclebin-items.mjs",
+      "size": 18833,
+      "sha256": "1754b88fd106621caa7bc4f111985f79dc7f4998fc429bf010ffb147ddb8364a"
+    },
+    {
+      "path": "server/scripts/qa/resume-agnon-vehaya-2026-06-07.mjs",
+      "size": 48966,
+      "sha256": "9f98a23f32e6b37804f0d2738a1d26aedcfaabbc24380ff02e22d323aa975af9"
+    },
+    {
+      "path": "server/scripts/qa/resync-cluster-d-existing-fresh.mjs",
+      "size": 23535,
+      "sha256": "32cd4be6bd98f7da162d55de958f4ed724e24f8bfeecb5e7a6d6adaa9fb8d750"
+    },
+    {
+      "path": "server/scripts/qa/resync-gaava-survey-choice-worksheets.mjs",
+      "size": 16270,
+      "sha256": "f446fb2a91afdb45767e45f1587bcb4cb891abc4ab4df00a28ca2f437054acc8"
+    },
+    {
+      "path": "server/scripts/qa/run-safrut5781-modern-remaining-manager.ps1",
+      "size": 4612,
+      "sha256": "19b63bf640ff25675df6d2c85133cb2581aeeb4b56b4614ac90bb82cedaca14e"
+    },
+    {
+      "path": "server/scripts/qa/run-safrut5781-targeted-repairs.ps1",
+      "size": 7567,
+      "sha256": "ce4c297a1eeec8855c72922c4532c01f3636d39b4fd0f5918a4638a84c918c8f"
+    },
+    {
+      "path": "server/scripts/qa/run-special-repair-unit.ps1",
+      "size": 2197,
+      "sha256": "46daaf5e700fa855d25f8ea94f8567daa6c5aff4021cc70b34328b273d45f644"
+    },
+    {
+      "path": "server/scripts/qa/run-teacher-guide-book-targets.mjs",
+      "size": 5907,
+      "sha256": "debd7e103633ca62b5916224e60cb473e06254b58783c70f333c77e23709ba65"
+    },
+    {
+      "path": "server/scripts/qa/sanitize-tehila-live-question-fields.mjs",
+      "size": 17917,
+      "sha256": "a06514bb13e4b5b321d08be667caaccf9c2af19d333e9ebb1be79a3358b3e7b5"
+    },
+    {
+      "path": "server/scripts/qa/sort-search-embed.mjs",
+      "size": 14587,
+      "sha256": "33ef7a4783f37b9b9da1d7955948e86acb0c3146e537c3bac7942f1cb88202a9"
+    },
+    {
+      "path": "server/scripts/qa/sync-existing-safrut5781-worksheets-from-reports.mjs",
+      "size": 9936,
+      "sha256": "96e4eafba1a5f7b4aabdf90f52b8b84e7ec670cfe5591154c854ac27e2ce8e3a"
+    },
+    {
+      "path": "server/scripts/qa/sync-gaava-external-link-alignment.mjs",
+      "size": 15588,
+      "sha256": "72c66a90039469c9a9071a5b1b4788faa4da1e6d8f912d458ef78a9f49669dc6"
+    },
+    {
+      "path": "server/scripts/qa/sync-tehila-worksheets-after-render-notes.mjs",
+      "size": 11004,
+      "sha256": "29f125cfa11c70f2d1e972b414f6249d37bd3e2bc9427e674d4483b8fbd3faf3"
+    },
+    {
+      "path": "server/scripts/qa/tmp-targeted-reading-compare.ts",
+      "size": 5664,
+      "sha256": "1a3b90230c156b7dbfcbcaa708231e40903985a9cc189ce7a1beb53482432362"
+    },
+    {
+      "path": "server/scripts/qa/update-drama-worksheet-intros.mjs",
+      "size": 26290,
+      "sha256": "f1e849e061f89012b069b349973033617ffd9001f4b999a0dd40543e95bcc706"
+    },
+    {
+      "path": "server/scripts/qa/update-roman-shortstory-worksheet-intros.mjs",
+      "size": 35674,
+      "sha256": "593b3ed42b3cfc133783e108bb8c5a05041fb6497a9c85be7de02dab453ec092"
+    },
+    {
+      "path": "server/scripts/qa/update-teacher-guide-book-button-label.mjs",
+      "size": 13799,
+      "sha256": "acd151767a3e366c437c5fc59064411a8f1ba4b2a5178d54768954e57adaefbe"
+    },
+    {
+      "path": "server/scripts/qa/verify-teacher-guide-book-placement.mjs",
+      "size": 8026,
+      "sha256": "112aa5b255c65cf4045471c91ff391fa3f94ff24f9ae601b337a8bc34bf107cf"
+    },
+    {
+      "path": "server/src/README.md",
+      "size": 1292,
+      "sha256": "3ccbed3b337f29ae2e94bdfc916f455f6f2e05b56f3f2f489708aebead7e3242"
+    },
+    {
+      "path": "server/src/app.module.ts",
+      "size": 633,
+      "sha256": "99ca25865d73eb40268ace288980ec82ab6e66c521b13ab0c211d8fbdc153bd2"
+    },
+    {
+      "path": "server/src/class-e-shared/ddmarkerTypes.ts",
+      "size": 349,
+      "sha256": "aa663d98a34dfedd5267e1833a40bbe8a3c1e85671df1fe468ca89cced07a672"
+    },
+    {
+      "path": "server/src/class-e-shared/ddwtosTypes.ts",
+      "size": 145,
+      "sha256": "38613184b84cd79ecadd873d72c2f04af016c6051d5557ffef47d8bfdbd0e162"
+    },
+    {
+      "path": "server/src/class-e-shared/designTypes.ts",
+      "size": 778,
+      "sha256": "cc5dd6810d8c359eeb84f9a6eb65241d55ca9f688a26cfa658e1d2bd806503d9"
+    },
+    {
+      "path": "server/src/class-e-shared/htmlUtils.ts",
+      "size": 4105,
+      "sha256": "468a6e532031117a6531c2e575d2be5c504e004191d2af5ef5dced0d1099fd92"
+    },
+    {
+      "path": "server/src/class-e-shared/questionDataTypes.ts",
+      "size": 181,
+      "sha256": "ba8260e476bfcaa4c659bba57b5b0e396daadee532a2e2807db6afd18c0cca74"
+    },
+    {
+      "path": "server/src/class-e-shared/wordselectTypes.ts",
+      "size": 217,
+      "sha256": "b8aeb1236fcae8481012497db5d5d49a2cba11664af49ddf4e6fb368b13e61b2"
+    },
+    {
+      "path": "server/src/class-e-to-html/convertSoldirTablesToCards.ts",
+      "size": 2162,
+      "sha256": "9bb0b50a33de3dc8e365a1bd0670b0542b04655eb33bfeae08e6549d5ae8cbd7"
+    },
+    {
+      "path": "server/src/class-e-to-html/convertTablesToCards.ts",
+      "size": 10551,
+      "sha256": "3071bcb5e177defa8dae308aa320874b9efbe615105fc6d717405b66c441e0ee"
+    },
+    {
+      "path": "server/src/class-e-to-html/pbackground.ts",
+      "size": 8675,
+      "sha256": "e3134054082c28ed3af7502ae56656e2edf69c41c55ab7a2022d9da6ef1e6a02"
+    },
+    {
+      "path": "server/src/class-e-to-html/renderPayloadToHtml.ts",
+      "size": 62339,
+      "sha256": "48e9b73efb4cb5d9c86764ae16d395f1fbdef11eacbd1aff52fc62506d60ff2f"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/CreateModuleXml.ts",
+      "size": 50560,
+      "sha256": "bea9d9060156251b1956e7b7997989fb4bdc44a73da1282d01f2d3b83469f47d"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/americanQuestion.ts",
+      "size": 3921,
+      "sha256": "15d7f3861f51653b519295a0bf85b0e5349d38590b0a0b14bfcb3016726c0d9c"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/cloudTagToEssay.ts",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/ddmarker.ts",
+      "size": 5252,
+      "sha256": "4d84466f88a9deecc5cec7c49e48c5584e348b5441f0f9b0f09f3f3a796cfb7f"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/description.ts",
+      "size": 1891,
+      "sha256": "6b5b058ccf02a2840f31aceca1905340c32cb981c7716e029773683c681e0c47"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/designComponents.full.json",
+      "size": 4365,
+      "sha256": "8584af2bd1c085f6f1cd5993d66dcc50d20cf1db05dd9e8b05b2b411aebb7608"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/design_template_matcher.ts",
+      "size": 5222,
+      "sha256": "d8fb20aab41bee2f2ea851f12918301b4b21627e5002b5fe4c1d09b702b3d70c"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/essay.ts",
+      "size": 8863,
+      "sha256": "b36d9bc46ca395fca79fcd620c081a49e666840354ee922e062fb6290112b0a9"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/gapfill.ts",
+      "size": 6409,
+      "sha256": "fc334a2f6c4f660ed951e222fcbcd680163986e86092b3a90e549ad3656229eb"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/groupMatch.ts",
+      "size": 16355,
+      "sha256": "f1a560439de87cc5d51b188ab86dfa0f498c297f7653ec3f4c503d3a8aae80e4"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/llmHtmlDesignPipeline.ts",
+      "size": 6744,
+      "sha256": "93ce63cb1a2695d48f283d4c2f40c7551f9015451f96967b3f85a9cecbfcc508"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/matching.ts",
+      "size": 9254,
+      "sha256": "036d0a78a864a01768e9736a7749be44aad8595838ab72311e5f7a355689b088"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/quiz.ts",
+      "size": 3747,
+      "sha256": "6ef2a4d1b8396022ebd59ee9e4733b72bee1e71a9061ddf90d0d8b07ebd80efe"
+    },
+    {
+      "path": "server/src/class-e-to-xmlModule/wordselect.ts",
+      "size": 25863,
+      "sha256": "c42473619e5be8dc451b2a4877ec02725fd368cb7df1d046f02b3a0ba5d2a0ef"
+    },
+    {
+      "path": "server/src/csv-dataset/catalog/genre-map.ts",
+      "size": 6214,
+      "sha256": "8d5381663ca3a6993c855c4d6a2784df64d4145cb2182668b2790abc8dad029a"
+    },
+    {
+      "path": "server/src/csv-dataset/catalog/safrut.constants.ts",
+      "size": 23410,
+      "sha256": "631bca6b0b09bb5144d63bbdbff0541772cf5e682ea0ed0d32def8d527ce7002"
+    },
+    {
+      "path": "server/src/csv-dataset/classe-api.client.ts",
+      "size": 6462,
+      "sha256": "d960104820f1df0741bb56a0b23bc178a28af50dda27373a6e23be82b3fe083a"
+    },
+    {
+      "path": "server/src/csv-dataset/csv-dataset.controller.ts",
+      "size": 2313,
+      "sha256": "146562e3f907b75b60a09739a583ce7cce4fea23fed054b196e04b7526f9fb96"
+    },
+    {
+      "path": "server/src/csv-dataset/csv-dataset.module.ts",
+      "size": 367,
+      "sha256": "9e07a5f8feafb2efd4fc7a71f5c0c46c696c378039f00f18139b8af7d977069c"
+    },
+    {
+      "path": "server/src/csv-dataset/csv-dataset.service.ts",
+      "size": 36597,
+      "sha256": "206dd397d4092cc97a943f10053668002f91eee6dce8a3cf2ab517f2cca4dce9"
+    },
+    {
+      "path": "server/src/csv-dataset/csv-normalizer.ts",
+      "size": 19895,
+      "sha256": "a45c9f2cfa9338604576d35fbdc0582086ec3539627924ba942109d0767995f7"
+    },
+    {
+      "path": "server/src/csv-dataset/entities/dataset.entity.ts",
+      "size": 2006,
+      "sha256": "4023d289305b2364a07720d2346007f3f6163ddd9c78cf535c4d10b1f6b34a4e"
+    },
+    {
+      "path": "server/src/csv-dataset/entities/lesson.entity.ts",
+      "size": 1368,
+      "sha256": "4c39b08f9efb4ca3450911aa35927a3a5b503505d71e05ee0897a3b96892ea0d"
+    },
+    {
+      "path": "server/src/csv-dataset/entities/status.ts",
+      "size": 156,
+      "sha256": "791c44cdd4e54962ae506c647fbc9f98aa3d61f5f1fe0797b73cc7cdd4620466"
+    },
+    {
+      "path": "server/src/csv-dataset/entities/task.entity.ts",
+      "size": 1581,
+      "sha256": "78cd9297d389982ea2f1e537a685031081c15d4406dc4644e6e7530a7c1a2f60"
+    },
+    {
+      "path": "server/src/csv-dataset/entities/unit.entity.ts",
+      "size": 1119,
+      "sha256": "a61787cab19fd0cead547bb7363ef7a1db3ac3ebba389fc3916daa2e15f97f08"
+    },
+    {
+      "path": "server/src/database/database.module.ts",
+      "size": 783,
+      "sha256": "c2763b8f63676ac39d6c92b403949fca93aa4b4b588ab8b26a7f50f0bb80df25"
+    },
+    {
+      "path": "server/src/external-api/external-api-proxy.controller.ts",
+      "size": 1090,
+      "sha256": "04077364d898470461d5202bdd685ca9dc420b8d2e52a81ea4959a0646b341bd"
+    },
+    {
+      "path": "server/src/external-api/external-api-proxy.service.ts",
+      "size": 2267,
+      "sha256": "3624f16832e8bc875d34f8c5caa9b39cb70e840c9952def335316bab2d3bfacf"
+    },
+    {
+      "path": "server/src/external-api/external-api.module.ts",
+      "size": 333,
+      "sha256": "ef9cc7f541ee0976bc70bedba50f3fc10fbaabfdb4324e836d69f89e2c34c135"
+    },
+    {
+      "path": "server/src/import-jobs/entities/import-job.entity.ts",
+      "size": 1322,
+      "sha256": "123577f197db275705be4504d885694f909e1a2ad46924b665d9b286dcd681eb"
+    },
+    {
+      "path": "server/src/import-jobs/import-jobs.controller.ts",
+      "size": 436,
+      "sha256": "aad1135ce08f1ff9b16321515679246e4ff694565b32d73e102a9c11d260ef39"
+    },
+    {
+      "path": "server/src/import-jobs/import-jobs.module.ts",
+      "size": 888,
+      "sha256": "1304888b9fe1194117b172b6f647d5a2cfcb2d617928b78df725d145670ab7bc"
+    },
+    {
+      "path": "server/src/import-jobs/import-jobs.service.ts",
+      "size": 9368,
+      "sha256": "ed5fb3726602f8741376c9fbd58828b06ea0e09d4f4e2826081c60ca5598cbc5"
+    },
+    {
+      "path": "server/src/lesson-fetcher/index.ts",
+      "size": 650,
+      "sha256": "571cdd8a239ab2c4985c20e0b28547e7705b513de6592ca64eadcd4a20795b67"
+    },
+    {
+      "path": "server/src/lesson-fetcher/lib/client.ts",
+      "size": 5692,
+      "sha256": "a2fc29d3d7b34a93934939203ba99e749259ef4e49ce440c5ea8e303c4f7065e"
+    },
+    {
+      "path": "server/src/lesson-fetcher/lib/types.ts",
+      "size": 1356,
+      "sha256": "aa6c235c98818534a7d6b71124021d8ee888a9cbddc2916aafb45634b774b312"
+    },
+    {
+      "path": "server/src/library-data/classeLiveLessonSectionTypes.ts",
+      "size": 761713,
+      "sha256": "ff26cdfc148a323f977a71a2a28a8b84d8e609861e24fc4933a644253675d28f"
+    },
+    {
+      "path": "server/src/library-data/safrut5781Categories.ts",
+      "size": 1199,
+      "sha256": "3bc5f0bd5496655f29a4942a2938e12f5de6fc815f88642b14b31897f04e9231"
+    },
+    {
+      "path": "server/src/library-data/safrutmmWorks.ts",
+      "size": 20718,
+      "sha256": "40ab39832c10be4095f8f597a3308f46c3b22f8957661918ab8effb9dbbd4bf7"
+    },
+    {
+      "path": "server/src/main.ts",
+      "size": 703,
+      "sha256": "012bec50a2aa74d8f112a063fdf432a0f3ba890e79165338b04a816e0df9102f"
+    },
+    {
+      "path": "server/src/render/classe-library-3-render.service.ts",
+      "size": 61090,
+      "sha256": "e36500039a51181b8f9842df641e300737de4b376b4b70c8e8441a4fd8a82cb9"
+    },
+    {
+      "path": "server/src/render/classe-library-3-split-policy.ts",
+      "size": 4308,
+      "sha256": "99f8710b0a66bf4e263bd84d3cb0b642c4566123f8626f3c6b4e45009683b18a"
+    },
+    {
+      "path": "server/src/render/dto/render-request.dto.ts",
+      "size": 593,
+      "sha256": "bff1884760ee0b1a50ee960abaf125dfe84b090bb44dd0ae13330c5cda238be1"
+    },
+    {
+      "path": "server/src/render/moodle-question-sync.service.ts",
+      "size": 283236,
+      "sha256": "a8912168182bd6b505c9d2957b7c4554e3675e8e3b8da5ea23e240db6b7ce3de"
+    },
+    {
+      "path": "server/src/render/render.controller.ts",
+      "size": 22865,
+      "sha256": "5b5e5d642b3ca1564d3709ba4dc64bcd693e3a6512b2062e8cf60f3113bbba7e"
+    },
+    {
+      "path": "server/src/render/render.module.ts",
+      "size": 587,
+      "sha256": "70b6d7575ed24b258fa4be4d4232656874d1a10b8f0363e79a6a730fd3da28a9"
+    },
+    {
+      "path": "server/src/render/render.service.ts",
+      "size": 69489,
+      "sha256": "296a30a851fb6386de8f1d8d49494a5e3d101efa35cce1b48739834536bca2b4"
+    },
+    {
+      "path": "server/src/render/split-screen-xml.ts",
+      "size": 1451,
+      "sha256": "165d958517828b80cc7901c1c36b613ede20af9ac1a98b238aee0e29dce38813"
+    },
+    {
+      "path": "server/src/render/template-mbz.service.ts",
+      "size": 57710,
+      "sha256": "10a68fb5fc08b4c9ada002e30abb13e1f963531d03dd8a11945df93e828d1f6d"
+    },
+    {
+      "path": "server/src/server.ts",
+      "size": 18,
+      "sha256": "d8c6db826f50f10bad6eb6edace1843628fb5ecf5d1dccebd0b6f77d02858414"
+    },
+    {
+      "path": "server/tsconfig.json",
+      "size": 425,
+      "sha256": "625d247a0333ecdcade8c1b2cea29e9a1f7b5115217fa79da27e85f1bfb00435"
+    },
+    {
+      "path": "shared/moodleWorksheetSyncArtifacts.ts",
+      "size": 19988,
+      "sha256": "a5be19ab906289bcfb469b725918666afb71da0731fa8968be6f5d43dbdb26f9"
+    },
+    {
+      "path": "tests/portability/Test-NoSecrets.ps1",
+      "size": 4454,
+      "sha256": "df539c15a2f1b5a94285f53a813c948fc2ea74e50f5ba5b89a99821a63018950"
+    },
+    {
+      "path": "tests/portability/Test-PathPortability.ps1",
+      "size": 1224,
+      "sha256": "aa5480a630fcd9879e6f06e79d75b1e758253af50956c41423a96913e5d0c09d"
+    },
+    {
+      "path": "tests/portability/Test-SecretTransfer.ps1",
+      "size": 5554,
+      "sha256": "2a7d30653ae5699c61b4b8376a4bd30761916fc39ea22198102dbdc67a5b4c2b"
+    },
+    {
+      "path": "README.md",
+      "size": 1190,
+      "sha256": "9bca9f30bfe5ab321a938f2a1cc115b029f1978e306ac07eda598ba7b7b79fd2"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 1032,
+      "sha256": "819f1dd958346e9e14dc1f2654f44c770f2e81b177091496d72857cd81b96a7d"
+    },
+    {
+      "path": "SOURCE_SNAPSHOT.json",
+      "size": 60684,
+      "sha256": "818f9fca4125f1576acdc65282235195f65d0d62ef4ff6dfe13d0e8686bf596e"
+    }
+  ]
+}

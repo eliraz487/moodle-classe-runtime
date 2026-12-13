@@ -1,0 +1,88 @@
+@use "../../utilities/functions" as *;
+
+.app-header {
+  border: rem(1) solid var(--line-soft);
+  border-radius: var(--radius-xl);
+  padding: rem(16);
+  background:
+    linear-gradient(136deg, rgba(255, 255, 255, 0.98), rgba(225, 238, 252, 0.88)),
+    linear-gradient(40deg, rgba(15, 159, 143, 0.1), rgba(255, 255, 255, 0.9));
+  box-shadow: var(--shadow-card);
+  display: flex;
+  gap: rem(16);
+  justify-content: space-between;
+  align-items: flex-start;
+
+  &__brand {
+    min-width: 0;
+  }
+
+  &__eyebrow {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    color: var(--ink-500);
+    font-size: var(--text-label-sm);
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__title {
+    margin: rem(7) 0 0;
+    color: var(--ink-900);
+    line-height: var(--line-height-display);
+    font-size: var(--text-display-lg);
+    font-weight: var(--font-weight-extrabold);
+    letter-spacing: var(--tracking-tight);
+  }
+
+  &__controls {
+    width: min(rem(680), 100%);
+    display: grid;
+    gap: rem(10);
+  }
+
+  &__upload-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: rem(8);
+    align-items: center;
+  }
+
+  &__file-name {
+    margin: 0;
+    font-size: var(--text-body-sm);
+    color: var(--ink-700);
+  }
+
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: rem(10);
+    font-size: var(--text-label-md);
+    color: var(--ink-500);
+    padding-top: rem(4);
+    border-top: rem(1) dashed rgba(29, 78, 216, 0.22);
+  }
+
+  &__toggle {
+    width: fit-content;
+    display: inline-flex;
+    align-items: center;
+    gap: rem(7);
+    font-size: var(--text-body-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--ink-700);
+    border: rem(1) solid rgba(29, 78, 216, 0.18);
+    border-radius: 999px;
+    padding: rem(6) rem(10);
+    background: rgba(255, 255, 255, 0.8);
+  }
+}
+
+@media (max-width: mq(1180)) {
+  .app-header {
+    flex-direction: column;
+  }
+}
+
+

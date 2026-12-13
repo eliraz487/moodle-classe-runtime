@@ -1,0 +1,48 @@
+html,
+body {
+  font-size: 62.5%;
+  font-family: "Rubik", "Segoe UI", sans-serif;
+}
+
+body {
+  font-size: 1.4rem;
+  font-weight: 400;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.6;
+  padding: 0.75rem;
+}
+
+img,
+iframe,
+embed,
+video,
+audio {
+  max-width: 100%;
+}
+
+img,
+video,
+audio {
+  height: auto;
+  display: block;
+}
+
+iframe {
+  width: 100%;
+  min-height: 20rem;
+  border: 0;
+}
+
+table {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  overflow-x: auto;
+}
+
+pre,
+code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

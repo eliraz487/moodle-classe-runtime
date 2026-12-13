@@ -1,0 +1,167 @@
+@use "../utilities/functions" as *;
+
+.lessons-page {
+  &__console {
+    display: grid;
+    gap: rem(14);
+    margin-bottom: rem(20);
+    background:
+      linear-gradient(90deg, rgba(29, 78, 216, 0.07), rgba(255, 255, 255, 0.9) 44%),
+      #fff;
+  }
+
+  &__console-head {
+    min-width: 0;
+    display: grid;
+    gap: rem(6);
+  }
+
+  &__console-copy.ant-typography {
+    margin: 0;
+    color: var(--ink-700);
+    font-size: var(--text-body-md);
+    line-height: var(--line-height-body);
+  }
+
+  &__workflow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: rem(10);
+  }
+
+  &__workflow article {
+    border: rem(1) solid rgba(29, 78, 216, 0.12);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.78);
+    padding: rem(12);
+    display: grid;
+    gap: rem(6);
+  }
+
+  &__workflow span {
+    width: rem(28);
+    height: rem(28);
+    border-radius: 999px;
+    background: var(--brand-700);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--text-label-md);
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__workflow strong {
+    color: var(--ink-900);
+    font-size: var(--text-body-md);
+  }
+
+  &__workflow p {
+    margin: 0;
+    color: var(--ink-500);
+    font-size: var(--text-body-sm);
+    line-height: var(--line-height-body);
+  }
+
+  &__batch {
+    display: grid;
+    gap: rem(14);
+    margin-bottom: rem(20);
+  }
+
+  &__batch-head {
+    min-width: 0;
+    display: grid;
+    gap: rem(6);
+  }
+
+  &__batch-copy.ant-typography {
+    margin: 0;
+    color: var(--ink-700);
+    font-size: var(--text-body-md);
+    line-height: var(--line-height-body);
+  }
+
+  &__batch-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: rem(10);
+  }
+
+  &__batch-results {
+    display: grid;
+    gap: rem(10);
+  }
+
+  &__batch-result {
+    border: rem(1) solid var(--line-soft);
+    border-radius: 16px;
+    background: linear-gradient(180deg, #ffffff, #fbfcfd);
+    padding: rem(14);
+    display: grid;
+    gap: rem(10);
+  }
+
+  &__batch-result--success {
+    border-color: rgba(34, 197, 94, 0.24);
+    background: linear-gradient(180deg, rgba(240, 253, 244, 0.94), #ffffff);
+  }
+
+  &__batch-result--error {
+    border-color: rgba(239, 68, 68, 0.24);
+    background: linear-gradient(180deg, rgba(254, 242, 242, 0.94), #ffffff);
+  }
+
+  &__batch-result-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: rem(12);
+    flex-wrap: wrap;
+  }
+
+  &__batch-result-head strong {
+    color: var(--ink-900);
+    font-size: var(--text-body-md);
+  }
+
+  &__batch-result-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: rem(6);
+    color: var(--ink-700);
+    font-size: var(--text-body-sm);
+    line-height: var(--line-height-body);
+  }
+
+  &__batch-result-grid a {
+    width: fit-content;
+    color: var(--brand-700);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  &__batch-result-grid a:hover {
+    color: var(--brand-600);
+  }
+}
+
+@media (max-width: mq(820)) {
+  .lessons-page__workflow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: mq(940)) {
+  .lessons-page {
+    &__batch-form {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+      align-items: center;
+    }
+
+    &__batch-result-grid {
+      grid-template-columns: minmax(0, 1.2fr) auto auto;
+      align-items: center;
+      gap: rem(12);
+    }
+  }
+}

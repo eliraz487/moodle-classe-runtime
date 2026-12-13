@@ -1,0 +1,30 @@
+@use "../../utilities/functions" as *;
+
+.app-shell {
+  min-height: 100vh;
+  padding: rem(20);
+  display: grid;
+  gap: rem(16);
+
+  &__body {
+    display: grid;
+    grid-template-columns: minmax(rem(280), rem(320)) minmax(0, 1fr) minmax(rem(300), rem(420));
+    gap: rem(16);
+    align-items: start;
+  }
+
+  &__panel {
+    min-width: 0;
+  }
+}
+
+@media (max-width: mq(1180)) {
+  .app-shell {
+    padding: rem(14);
+
+    &__body {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Functional Specification</title>
+    <link rel="stylesheet" href="/figma-docs/styles.css" />
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+  </head>
+  <body>
+    <main class="doc-shell">
+      <section class="doc-hero">
+        <span class="doc-hero__eyebrow">Functional Spec</span>
+        <h1 class="doc-hero__title">אפיון פונקציונלי</h1>
+        <p class="doc-hero__text">
+          זהו האפיון הפונקציונלי של המערכת ברמת מוצר: מטרות, משתמשים, זרימות, חוקים ומצבי
+          מערכת. זה החומר שאמור לשבת לצד המסכים והקומפוננטות בקובץ Figma של פרויקט אמיתי.
+        </p>
+      </section>
+
+      <section class="doc-spec">
+        <span class="doc-spec__eyebrow">Product Definition</span>
+        <h2 class="doc-spec__title">System Purpose</h2>
+        <p class="doc-spec__text">
+          מערכת פנימית שממירה תוכן Classe ל־Moodle-ready outputs, מאפשרת בחירת משימות, render
+          כפול ל־Module XML ו־Split XML, עריכה ידנית, preview וייצוא.
+        </p>
+
+        <div class="spec-grid">
+          <article class="spec-card">
+            <h3 class="spec-card__title">Primary Users</h3>
+            <div class="spec-card__body">
+              <ul class="spec-list">
+                <li>עורכי תוכן חינוכי</li>
+                <li>Instructional Designers</li>
+                <li>Moodle Admins</li>
+                <li>QA / Operations</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="spec-card">
+            <h3 class="spec-card__title">Primary Outputs</h3>
+            <div class="spec-card__body">
+              <ul class="spec-list">
+                <li>Module XML לשאלות Moodle</li>
+                <li>Split XML לעמודי תוכן</li>
+                <li>קלט JSON ל־debug</li>
+                <li>Moodle Import Guide</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="spec-card">
+            <h3 class="spec-card__title">Key Work Modes</h3>
+            <div class="spec-card__body">
+              <ul class="spec-list">
+                <li>Browse datasets and hierarchy</li>
+                <li>Select tasks</li>
+                <li>Render from source</li>
+                <li>Edit / compare / export</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="spec-card spec-card--wide">
+            <h3 class="spec-card__title">Core Functional Rules</h3>
+            <div class="spec-card__body">
+              <div class="spec-two-col">
+                <div>
+                  <div class="spec-caption">Selection Rules</div>
+                  <ul class="spec-list">
+                    <li>Tasks screen must support selecting visible tasks and continuing with only those IDs.</li>
+                    <li>Filtering affects what is displayed, while selection state remains explicit and countable.</li>
+                    <li>Automation opens only with selected task IDs from query string.</li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="spec-caption">Automation Rules</div>
+                  <ul class="spec-list">
+                    <li>Render is source-driven and can be re-generated from source.</li>
+                    <li>Dirty state must guard navigation away from automation.</li>
+                    <li>Compare mode is page-based: content pages on the right, module questions on the left.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="spec-card">
+            <h3 class="spec-card__title">Automation Tabs</h3>
+            <div class="spec-card__body">
+              <ul class="spec-list">
+                <li>Split XML: preview + split editing</li>
+                <li>Module XML: file / edit / preview</li>
+                <li>קלט JSON: raw normalized input</li>
+                <li>Import Guide: export support</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="spec-card">
+            <h3 class="spec-card__title">Critical States</h3>
+            <div class="spec-card__body">
+              <ul class="spec-list">
+                <li>loading</li>
+                <li>empty</li>
+                <li>error</li>
+                <li>dirty</li>
+                <li>no page mapping / ללא שיוך</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="spec-card">
+            <h3 class="spec-card__title">Copy And Export Actions</h3>
+            <div class="spec-card__body">
+              <ul class="spec-list">
+                <li>Copy full page HTML</li>
+                <li>Copy item HTML</li>
+                <li>Download Module XML</li>
+                <li>Use import guide for Moodle steps</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

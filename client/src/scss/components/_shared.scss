@@ -1,0 +1,121 @@
+@use "../utilities/functions" as *;
+
+.panel {
+  border: rem(1) solid var(--line-soft);
+  border-radius: var(--radius-xl);
+  background: var(--surface-card);
+  padding: rem(18);
+  text-align: right;
+  box-shadow: var(--shadow-soft);
+  min-width: 0;
+
+  &__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: rem(12);
+    margin-bottom: rem(14);
+    min-width: 0;
+  }
+
+  &__title {
+    margin: 0;
+    font-family: var(--font-family-base);
+    font-size: var(--text-title-sm);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-title);
+    color: var(--ink-900);
+    min-width: 0;
+  }
+}
+
+.button {
+  border: rem(1) solid transparent;
+  border-radius: 12px;
+  padding: rem(9) rem(13);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    border-color 0.18s ease;
+  background: var(--brand-100);
+  color: var(--ink-900);
+
+  &:hover:not(:disabled) {
+    transform: translateY(rem(-1));
+  }
+
+  &:focus-visible {
+    outline: rem(3) solid rgba(29, 78, 216, 0.24);
+    outline-offset: rem(1);
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  &--primary {
+    background: linear-gradient(122deg, var(--brand-700), var(--brand-500));
+    color: #fff;
+    box-shadow: 0 rem(12) rem(20) rgba(29, 78, 216, 0.18);
+  }
+
+  &--secondary {
+    background: linear-gradient(122deg, var(--brand-600), var(--brand-700));
+    color: #fff;
+    box-shadow: 0 rem(12) rem(20) rgba(29, 78, 216, 0.18);
+  }
+
+  &--ghost {
+    border-color: var(--line-soft);
+    background: #fff;
+  }
+
+  &--tab {
+    border-color: rgba(29, 78, 216, 0.18);
+    background: var(--brand-100);
+  }
+
+  &--tab-active {
+    border-color: rgba(29, 78, 216, 0.38);
+    background: linear-gradient(126deg, var(--brand-700), var(--brand-500));
+    color: #fff;
+  }
+}
+
+.preview-canvas--neutral {
+  border: rem(1) solid var(--line-soft);
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  padding: rem(12);
+  box-shadow: inset 0 rem(1) 0 rgba(255, 255, 255, 0.8);
+}
+
+.preview-canvas--neutral iframe,
+.preview-canvas--neutral embed,
+.preview-canvas--neutral video,
+.preview-canvas--neutral img {
+  max-width: 100%;
+}
+
+.preview-canvas--neutral img {
+  height: auto;
+}
+
+.preview-canvas--neutral iframe {
+  width: 100%;
+  min-height: rem(420);
+  border: 0;
+}
+
+.app-shell__loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: start center;
+  padding-top: 20vh;
+}
+
+
+

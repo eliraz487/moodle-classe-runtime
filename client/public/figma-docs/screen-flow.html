@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen Flow And Click Map</title>
+    <link rel="stylesheet" href="/figma-docs/styles.css" />
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+  </head>
+  <body>
+    <main class="doc-shell">
+      <section class="doc-hero">
+        <span class="doc-hero__eyebrow">Screen Diagram</span>
+        <h1 class="doc-hero__title">מפת מסכים ותגובות ללחיצה</h1>
+        <p class="doc-hero__text">
+          זה תרשים המסכים של ה־frontend ומה קורה כשמשתמש לוחץ על כל אזור פעולה מרכזי.
+          זה החלק שמסביר את ה־UX flow בתוך הקובץ.
+        </p>
+      </section>
+
+      <section class="doc-flow">
+        <span class="doc-flow__eyebrow">Primary Flow</span>
+        <h2 class="doc-flow__title">Main Navigation Journey</h2>
+        <p class="doc-flow__text">
+          הזרימה הראשית היא רציפה: dataset → unit → lesson → tasks → automation.
+        </p>
+
+        <div class="flow-track">
+          <article class="flow-card">
+            <span class="flow-card__step">Step 01</span>
+            <h3 class="flow-card__title">Datasets</h3>
+            <p class="flow-card__text">
+              המשתמש בוחר dataset זמין לעבודה ורואה סטטוסי עיבוד וכניסה ליחידות.
+            </p>
+            <div class="flow-card__actions">
+              <div class="flow-action">לחיצה על “פתיחת יחידות” → מעבר למסך Units</div>
+              <div class="flow-action">חיפוש dataset → סינון כרטיסים</div>
+            </div>
+          </article>
+
+          <article class="flow-card">
+            <span class="flow-card__step">Step 02</span>
+            <h3 class="flow-card__title">Units</h3>
+            <p class="flow-card__text">
+              בחירת יחידה לימודית מתוך קבוצות ז׳אנרים, עם חיפוש ומיון.
+            </p>
+            <div class="flow-card__actions">
+              <div class="flow-action">לחיצה על unit card → מעבר למסך Lessons</div>
+              <div class="flow-action">פילטר ז׳אנר → שינוי grid visible</div>
+            </div>
+          </article>
+
+          <article class="flow-card">
+            <span class="flow-card__step">Step 03</span>
+            <h3 class="flow-card__title">Lessons</h3>
+            <p class="flow-card__text">
+              בחירת שיעור מתוך היחידה. כל כרטיס מוביל ישירות לרשימת משימות.
+            </p>
+            <div class="flow-card__actions">
+              <div class="flow-action">לחיצה על lesson card → מעבר למסך Tasks</div>
+              <div class="flow-action">חזרה ליחידות → navigation back</div>
+            </div>
+          </article>
+
+          <article class="flow-card">
+            <span class="flow-card__step">Step 04</span>
+            <h3 class="flow-card__title">Tasks</h3>
+            <p class="flow-card__text">
+              בחירת משימות לעיבוד. זהו שלב ה־selection לפני automation.
+            </p>
+            <div class="flow-card__actions">
+              <div class="flow-action">לחיצה על task row → toggle selection</div>
+              <div class="flow-action">“המשך לאוטומציה” → מעבר למסך Automation</div>
+            </div>
+          </article>
+
+          <article class="flow-card">
+            <span class="flow-card__step">Step 05</span>
+            <h3 class="flow-card__title">Automation</h3>
+            <p class="flow-card__text">
+              עיבוד, עריכה, השוואה, preview וייצוא של Module XML ו־Split XML.
+            </p>
+            <div class="flow-card__actions">
+              <div class="flow-action">Tabs → החלפת mode עבודה</div>
+              <div class="flow-action">Next Lesson → מעבר לשיעור הבא עם guard</div>
+            </div>
+          </article>
+        </div>
+
+        <div class="flow-subgrid">
+          <article class="flow-detail">
+            <h3 class="flow-detail__title">Automation Click Map</h3>
+            <ul class="flow-list">
+              <li>“הגדרות” פותח popover עם קטגוריה, index start ו־include area 1.</li>
+              <li>“הפק מחדש” מריץ render מחדש מהמקור, עם warning אם יש dirty state.</li>
+              <li>“ייצא Module XML” מוריד את ה־XML המעודכן לקובץ.</li>
+              <li>טאב “Split XML” מציג preview או editor של עמודי התוכן.</li>
+              <li>טאב “Module XML” מציג raw / structured edit / preview.</li>
+              <li>טאב “קלט JSON” מציג את הקלט שמוזן לרינדור.</li>
+              <li>טאב “מדריך ייבוא” מציג export guide ל־Moodle.</li>
+            </ul>
+          </article>
+
+          <article class="flow-detail">
+            <h3 class="flow-detail__title">Compare Mode Click Map</h3>
+            <ul class="flow-list">
+              <li>בחירת עמוד פעיל מחליפה יחד את pane של עמודי התוכן ואת pane של שאלות המודול.</li>
+              <li>כפתורי “למעלה / למטה” מסדרים מחדש את סדר עמודי ה־Split.</li>
+              <li>“העתק HTML של כל העמוד” מעתיק את כל HTML של העמוד הנבחר.</li>
+              <li>“העתק HTML פריט” מעתיק את ה־HTML של item ספציפי.</li>
+              <li>“שיעור הבא” מנווט לשיעור הבא, עם confirm אם יש שינויים לא שמורים.</li>
+              <li>“בחירת משימות” מחזיר למסך Tasks, גם כן עם guard על dirty state.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

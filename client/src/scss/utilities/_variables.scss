@@ -1,0 +1,60 @@
+@use "./functions" as *;
+
+:root {
+  --font-family-base: "Rubik", "Segoe UI", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --tracking-tight: 0;
+  --tracking-wide: 0;
+  --text-display-xl: #{rem(40)};
+  --text-display-lg: #{rem(32)};
+  --text-title-xl: #{rem(28)};
+  --text-title-lg: #{rem(24)};
+  --text-title-md: #{rem(20)};
+  --text-title-sm: #{rem(18)};
+  --text-body-lg: #{rem(16)};
+  --text-body-md: #{rem(14)};
+  --text-body-sm: #{rem(13)};
+  --text-label-md: #{rem(12)};
+  --text-label-sm: #{rem(11)};
+  --line-height-display: 1.05;
+  --line-height-title: 1.18;
+  --line-height-body: 1.6;
+  --line-height-compact: 1.35;
+  --bg-main: #edf4fa;
+  --surface-glass: rgba(255, 255, 255, 0.9);
+  --surface-card: #ffffff;
+  --surface-muted: #f5f8fb;
+  --surface-panel: #fbfdff;
+  --line-soft: rgba(22, 68, 112, 0.12);
+  --line-strong: rgba(22, 68, 112, 0.24);
+  --ink-900: #102033;
+  --ink-700: #2f4b67;
+  --ink-500: #637f98;
+  --ink-600: #48657f;
+  --brand-700: #1d4ed8;
+  --brand-600: #2563eb;
+  --brand-500: #0f9f8f;
+  --brand-100: #e1eefc;
+  --mint-600: #0f766e;
+  --mint-100: #ccfbf1;
+  --radius-xxl: 16px;
+  --radius-xl: 12px;
+  --radius-lg: 8px;
+  --radius-md: 6px;
+  --shadow-card: 0 rem(16) rem(34) rgba(16, 32, 51, 0.1);
+  --shadow-soft: 0 rem(7) rem(18) rgba(16, 32, 51, 0.07);
+}
+
+@media (max-width: mq(720)) {
+  :root {
+    --text-display-xl: #{rem(32)};
+    --text-display-lg: #{rem(28)};
+    --text-title-xl: #{rem(24)};
+    --text-title-lg: #{rem(21)};
+  }
+}
+

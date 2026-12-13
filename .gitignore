@@ -1,0 +1,47 @@
+.playwright-cli/
+.playwright-mcp/
+.env
+client/.env
+server/.env
+server/.playwright-cli/
+server/.playwright-mcp/
+output/
+server/output/
+client/dist/
+server/dist/
+*.log
+*.tmp
+.claude/
+CLAUDE.md
+.codex-logs/
+client/.codex-logs/
+server/.codex-logs/
+
+# Module portability: secrets and machine-local state
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+!**/.env.local.example
+auth.json
+**/auth.json
+private-state/
+private-audit/
+backups/
+browser-profiles/
+.module-local/
+module-portability-local.json
+**/Cookies
+**/Login Data
+**/Web Data
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite
+*.sqlite3
+*.db
+*.module-secrets.enc
+.module-secret-transfer/
+*.module-restore-old-*

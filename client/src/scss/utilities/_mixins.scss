@@ -1,0 +1,43 @@
+@use "./functions" as *;
+
+@mixin panel-surface {
+  border: rem(1) solid var(--line-soft);
+  border-radius: var(--radius-xl);
+  background: var(--surface-card);
+  box-shadow: var(--shadow-soft);
+}
+
+@mixin custom-scrollbar(
+  $size: 0.8rem,
+  $thumb-color: rgba(148, 163, 184, 0.88),
+  $thumb-hover-color: rgba(100, 116, 139, 0.96),
+  $track-color: rgba(226, 232, 240, 0.64)
+) {
+  scrollbar-width: thin;
+  scrollbar-color: #{$thumb-color} #{$track-color};
+
+  &::-webkit-scrollbar {
+    width: $size;
+    height: $size;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $track-color;
+    border-radius: 999px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $thumb-color;
+    border-radius: 999px;
+    border: 0.2rem solid $track-color;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: $thumb-hover-color;
+  }
+
+  &::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+

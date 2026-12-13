@@ -1,0 +1,107 @@
+@use "../../utilities/functions" as *;
+
+.xml-preview {
+  display: grid;
+  gap: rem(12);
+
+  &__head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: rem(12);
+    flex-wrap: wrap;
+  }
+
+  &__heading {
+    display: grid;
+    gap: rem(4);
+  }
+
+  &__heading h4 {
+    margin: 0;
+    font-size: rem(18);
+    color: var(--ink-900);
+  }
+
+  &__eyebrow {
+    font-size: rem(12);
+    text-transform: uppercase;
+    letter-spacing: 0;
+    color: var(--ink-500);
+    font-weight: 700;
+  }
+
+  &__head button {
+    height: rem(34);
+    border: 0;
+    border-radius: 10px;
+    background: #f1f5f9;
+    color: var(--ink-700);
+    padding: 0 rem(12);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  &__head button:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+
+  &__surface {
+    border: rem(1) solid var(--line-soft);
+    border-radius: 16px;
+    background: #fff;
+    overflow: hidden;
+  }
+
+  &__codebar {
+    height: rem(40);
+    border-bottom: rem(1) solid var(--line-soft);
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    gap: rem(8);
+    padding: 0 rem(14);
+  }
+
+  &__dot {
+    width: rem(10);
+    height: rem(10);
+    border-radius: 999px;
+    background: #cbd5e1;
+  }
+
+  &__filename {
+    margin-inline-start: rem(8);
+    font-size: rem(12);
+    color: var(--ink-500);
+  }
+
+  &__content {
+    width: 100%;
+    min-height: rem(400);
+    border: 0;
+    resize: vertical;
+    padding: rem(16);
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: rem(12);
+    line-height: 1.48;
+    color: var(--ink-900);
+    direction: ltr;
+    text-align: left;
+    outline: none;
+    background: #fff;
+  }
+
+  &__empty-state {
+    padding: rem(28) rem(18);
+    border: rem(1) dashed var(--line-soft);
+    border-radius: 14px;
+    background: #fff;
+    text-align: center;
+    color: var(--ink-500);
+    font-size: rem(14);
+  }
+}
+
+

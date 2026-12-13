@@ -1,0 +1,216 @@
+@use "../../utilities/functions" as *;
+
+.page-layout-shell {
+  min-height: 100vh;
+  padding: rem(18);
+  display: grid;
+  gap: rem(14);
+}
+
+.app-nav {
+  min-height: rem(58);
+  padding: rem(8) rem(16);
+  border: rem(1) solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(245, 248, 251, 0.94));
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  align-items: center;
+  gap: rem(10);
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: rem(10);
+    margin-inline-end: rem(20);
+    text-decoration: none;
+    color: var(--ink-900);
+  }
+
+  &__brand-icon {
+    width: rem(36);
+    height: rem(36);
+    border-radius: var(--radius-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--brand-700), var(--brand-500));
+    color: #fff;
+    font-size: rem(16);
+  }
+
+  &__brand-copy {
+    display: grid;
+    gap: rem(1);
+  }
+
+  &__brand-copy strong {
+    font-size: var(--text-body-md);
+    line-height: var(--line-height-compact);
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__brand-copy span {
+    font-size: var(--text-label-sm);
+    color: var(--brand-700);
+    font-weight: var(--font-weight-medium);
+  }
+
+  &__links {
+    display: flex;
+    align-items: center;
+    gap: rem(6);
+  }
+
+  &__link {
+    height: rem(38);
+    padding: 0 rem(14);
+    border-radius: var(--radius-md);
+    display: inline-flex;
+    align-items: center;
+    gap: rem(8);
+    text-decoration: none;
+    color: var(--ink-500);
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  &__link:hover {
+    background: rgba(29, 78, 216, 0.08);
+    color: var(--ink-900);
+  }
+
+  &__link--active {
+    background: var(--brand-100);
+    color: var(--brand-700);
+    font-weight: 700;
+  }
+
+  &__link-icon {
+    font-size: rem(15);
+  }
+
+  &__actions {
+    margin-inline-start: auto;
+    display: flex;
+    align-items: center;
+  }
+
+  &__settings.ant-btn {
+    color: var(--ink-500);
+  }
+}
+
+.page-layout {
+  display: grid;
+  gap: rem(16);
+
+  &__header {
+    border: rem(1) solid var(--line-soft);
+    border-radius: var(--radius-xl);
+    background:
+      linear-gradient(90deg, rgba(29, 78, 216, 0.1), rgba(255, 255, 255, 0.88) 42%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(245, 248, 251, 0.94));
+    box-shadow: var(--shadow-card);
+    padding: rem(22);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: rem(18);
+  }
+
+  &__copy {
+    min-width: 0;
+    display: grid;
+    gap: rem(8);
+  }
+
+  &__breadcrumbs {
+    font-size: var(--text-label-md);
+    color: var(--ink-700);
+  }
+
+  &__breadcrumbs .ant-breadcrumb-link,
+  &__breadcrumbs .ant-breadcrumb-separator {
+    color: var(--ink-500);
+    font-size: var(--text-label-md);
+  }
+
+  &__crumb-link {
+    color: var(--ink-700);
+    text-decoration: none;
+  }
+
+  &__crumb-link:hover {
+    color: var(--ink-900);
+  }
+
+  &__crumb-current {
+    color: var(--ink-900);
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__title {
+    margin: 0;
+    font-size: var(--text-display-xl);
+    line-height: var(--line-height-display);
+    color: var(--ink-900);
+    font-weight: var(--font-weight-extrabold);
+    letter-spacing: var(--tracking-tight);
+  }
+
+  &__subtitle {
+    margin: 0;
+    color: var(--ink-700);
+    font-size: var(--text-body-lg);
+    line-height: var(--line-height-body);
+    max-width: rem(720);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: rem(8);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  &__action-row {
+    display: flex;
+    gap: rem(8);
+    flex-wrap: wrap;
+  }
+
+  &__content {
+    display: grid;
+    gap: rem(16);
+    align-content: start;
+  }
+}
+
+@media (max-width: mq(1180)) {
+  .page-layout-shell {
+    padding: rem(12);
+  }
+
+  .app-nav {
+    height: auto;
+    padding: rem(12);
+    flex-wrap: wrap;
+  }
+
+  .page-layout {
+    &__header {
+      flex-direction: column;
+      padding: rem(18);
+    }
+
+    &__actions {
+      justify-content: flex-start;
+    }
+  }
+}
+
+

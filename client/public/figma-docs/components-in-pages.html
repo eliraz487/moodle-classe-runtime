@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Components And Page Composition</title>
+    <link rel="stylesheet" href="/figma-docs/styles.css" />
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+  </head>
+  <body>
+    <main class="doc-shell">
+      <section class="doc-hero">
+        <span class="doc-hero__eyebrow">Frontend Architecture</span>
+        <h1 class="doc-hero__title">קומפוננטות בדפים</h1>
+        <p class="doc-hero__text">
+          מפת ה־frontend מסודרת לפי קומפוננטות, ולא לפי מסכים בלבד. זה החומר שצריך להופיע
+          בקובץ Figma של פרויקט אמיתי: מהם ה־shared components, אילו דפים צורכים אותם, ומה
+          המבנה הקבוע של כל מסך.
+        </p>
+        <div class="doc-hero__meta">
+          <span class="doc-pill">App Nav + Page Layout</span>
+          <span class="doc-pill">Selection Components</span>
+          <span class="doc-pill">Automation Workspace</span>
+          <span class="doc-pill">Preview + Editor Surfaces</span>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <span class="doc-section__eyebrow">Core Library</span>
+        <h2 class="doc-section__title">Shared UI Components</h2>
+        <p class="doc-section__text">
+          אלה אבני הבניין הקבועות שהדפים אמורים להרכיב מהן את החוויה, ולא לצייר מחדש כל מסך.
+        </p>
+
+        <div class="component-grid">
+          <article class="component-card">
+            <h3 class="component-card__title">Navigation Shell</h3>
+            <p class="component-card__meta">
+              רכיבי מסגרת חוצי מערכת: app-nav, page-layout, breadcrumbs, action row.
+            </p>
+            <div class="token-row">
+              <span class="token">app-nav</span>
+              <span class="token">page-layout</span>
+              <span class="token">breadcrumbs</span>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <h3 class="component-card__title">Explorer Components</h3>
+            <p class="component-card__meta">
+              רכיבי בחירה וסינון למסכי datasets, units, lessons, tasks.
+            </p>
+            <div class="token-row">
+              <span class="token">datasets-hero</span>
+              <span class="token">dataset-card</span>
+              <span class="token">unit-selector__card</span>
+              <span class="token">lesson-list__card</span>
+              <span class="token">tasks-screen__task-row</span>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <h3 class="component-card__title">Automation Workspace</h3>
+            <p class="component-card__meta">
+              הרכיבים שמרכיבים את מסך העבודה: topbar, toolbar, tabs, compare panes, counters.
+            </p>
+            <div class="token-row">
+              <span class="token">automation-screen__topbar</span>
+              <span class="token">workspace-toolbar</span>
+              <span class="token">compare-pane--pages</span>
+              <span class="token">compare-pane--questions</span>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <h3 class="component-card__title">Editing Surfaces</h3>
+            <p class="component-card__meta">
+              משטחי עריכה ותצוגה מקדימה עבור XML, HTML ותוכן שאלות.
+            </p>
+            <div class="token-row">
+              <span class="token">module-editor</span>
+              <span class="token">split-editor</span>
+              <span class="token">xml-preview</span>
+              <span class="token">embedded-html-editor</span>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <h3 class="component-card__title">Guidance And Debug</h3>
+            <p class="component-card__meta">
+              רכיבים מערכתיים שמסבירים מה לעשות ומאפשרים QA/ops.
+            </p>
+            <div class="token-row">
+              <span class="token">moodle-guide</span>
+              <span class="token">debug-panel</span>
+              <span class="token">alerts</span>
+              <span class="token">empty/loading states</span>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <h3 class="component-card__title">State Patterns</h3>
+            <p class="component-card__meta">
+              מצבי UI שחייבים להיות אחידים בכל הקובץ: default, selected, loading, empty, dirty,
+              disabled, error.
+            </p>
+            <div class="token-row">
+              <span class="token">selected</span>
+              <span class="token">loading</span>
+              <span class="token">empty</span>
+              <span class="token">dirty</span>
+              <span class="token">error</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <span class="doc-section__eyebrow">Page Composition</span>
+        <h2 class="doc-section__title">Which Page Uses Which Components</h2>
+        <p class="doc-section__text">
+          זה המיפוי שצריך להופיע בקובץ כדי להראות שדפים בנויים מספריית קומפוננטות קיימת.
+        </p>
+
+        <div class="page-map">
+          <article class="page-map__page">
+            <h3 class="page-map__title">Datasets Page</h3>
+            <p class="page-map__meta">PageLayout + datasets hero + dataset cards</p>
+            <div class="page-map__body">
+              <div class="page-map__row">
+                <span class="page-map__label">Structure</span>
+                <div class="token-row">
+                  <span class="token">app-nav</span>
+                  <span class="token">page-layout</span>
+                  <span class="token">datasets-hero</span>
+                  <span class="token">dataset-grid</span>
+                </div>
+              </div>
+              <div class="page-map__row">
+                <span class="page-map__label">Main Actions</span>
+                <div class="token-row">
+                  <span class="token">search</span>
+                  <span class="token">refresh</span>
+                  <span class="token">open units</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="page-map__page">
+            <h3 class="page-map__title">Units Page</h3>
+            <p class="page-map__meta">PageLayout + UnitSelector + grouped unit cards</p>
+            <div class="page-map__body">
+              <div class="page-map__row">
+                <span class="page-map__label">Structure</span>
+                <div class="token-row">
+                  <span class="token">page-layout</span>
+                  <span class="token">unit-selector</span>
+                  <span class="token">group filters</span>
+                  <span class="token">unit card</span>
+                </div>
+              </div>
+              <div class="page-map__row">
+                <span class="page-map__label">Main Actions</span>
+                <div class="token-row">
+                  <span class="token">search by externalUnitId</span>
+                  <span class="token">sort</span>
+                  <span class="token">open lessons</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="page-map__page">
+            <h3 class="page-map__title">Lessons Page</h3>
+            <p class="page-map__meta">PageLayout + LessonList + lesson cards</p>
+            <div class="page-map__body">
+              <div class="page-map__row">
+                <span class="page-map__label">Structure</span>
+                <div class="token-row">
+                  <span class="token">page-layout</span>
+                  <span class="token">lesson-list</span>
+                  <span class="token">lesson-list__card</span>
+                </div>
+              </div>
+              <div class="page-map__row">
+                <span class="page-map__label">Main Actions</span>
+                <div class="token-row">
+                  <span class="token">search by lesson name</span>
+                  <span class="token">sort</span>
+                  <span class="token">open tasks</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="page-map__page">
+            <h3 class="page-map__title">Tasks Page</h3>
+            <p class="page-map__meta">Dedicated selection screen with reusable task-row pattern</p>
+            <div class="page-map__body">
+              <div class="page-map__row">
+                <span class="page-map__label">Structure</span>
+                <div class="token-row">
+                  <span class="token">tasks header</span>
+                  <span class="token">search + sort bar</span>
+                  <span class="token">controls bar</span>
+                  <span class="token">task row</span>
+                </div>
+              </div>
+              <div class="page-map__row">
+                <span class="page-map__label">Main Actions</span>
+                <div class="token-row">
+                  <span class="token">select row</span>
+                  <span class="token">select all visible</span>
+                  <span class="token">continue to automation</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="page-map__page">
+            <h3 class="page-map__title">Automation Page</h3>
+            <p class="page-map__meta">Workspace assembled from modular UI blocks</p>
+            <div class="page-map__body">
+              <div class="page-map__row">
+                <span class="page-map__label">Structure</span>
+                <div class="token-row">
+                  <span class="token">topbar</span>
+                  <span class="token">selection card</span>
+                  <span class="token">workspace toolbar</span>
+                  <span class="token">tabs</span>
+                  <span class="token">modebar</span>
+                  <span class="token">compare panes</span>
+                </div>
+              </div>
+              <div class="page-map__row">
+                <span class="page-map__label">Nested Surfaces</span>
+                <div class="token-row">
+                  <span class="token">split-preview</span>
+                  <span class="token">module-preview</span>
+                  <span class="token">split-editor</span>
+                  <span class="token">module-editor</span>
+                  <span class="token">xml-preview</span>
+                  <span class="token">moodle-guide</span>
+                  <span class="token">debug-panel</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="page-map__page">
+            <h3 class="page-map__title">Project Rule</h3>
+            <p class="page-map__meta">Every screen should be represented as composition, not as a one-off frame</p>
+            <div class="page-map__body">
+              <div class="page-map__row">
+                <span class="page-map__label">Rule</span>
+                <div class="token-row">
+                  <span class="token">Pages consume components</span>
+                  <span class="token">Components have states</span>
+                  <span class="token">Docs describe reuse</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

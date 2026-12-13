@@ -1,0 +1,40 @@
+﻿@use "../../utilities/functions" as *;
+
+.debug-panel {
+  &__collapse {
+    background: transparent;
+    border: 0;
+  }
+
+  &__collapse .ant-collapse-item {
+    border: rem(1) solid rgba(128, 86, 73, 0.2);
+    border-radius: var(--radius-md);
+    background: var(--surface-muted);
+    margin-bottom: rem(8);
+  }
+
+  &__collapse .ant-collapse-header {
+    font-family: var(--font-family-base);
+    color: var(--ink-700);
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__collapse .ant-collapse-content-box {
+    padding-top: rem(6);
+  }
+
+  &__code {
+    direction: ltr;
+    text-align: left;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: var(--text-label-sm);
+    line-height: 1.45;
+  }
+
+  .ant-list-item {
+    align-items: center;
+    justify-content: flex-start;
+    gap: rem(8);
+  }
+}
+

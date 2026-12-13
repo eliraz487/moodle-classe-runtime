@@ -1,0 +1,25 @@
+@use "sass:math";
+
+@function rem($value, $base: 10) {
+  @if math.is-unitless($value) {
+    @return math.div($value, $base) * 1rem;
+  }
+
+  @if unit($value) == "px" {
+    @return math.div($value, $base * 1px) * 1rem;
+  }
+
+  @return $value;
+}
+
+@function mq($value, $base: 16) {
+  @if math.is-unitless($value) {
+    @return math.div($value, $base) * 1rem;
+  }
+
+  @if unit($value) == "px" {
+    @return math.div($value, $base * 1px) * 1rem;
+  }
+
+  @return $value;
+}

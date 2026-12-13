@@ -1,0 +1,56 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+html,
+body {
+  min-height: 100vh;
+  font-family: var(--font-family-base);
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--text-body-md);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+  direction: rtl;
+  color: var(--ink-900);
+  overflow-x: hidden;
+  background:
+    linear-gradient(90deg, rgba(29, 78, 216, 0.04) 0 1px, transparent 1px 48px),
+    linear-gradient(180deg, rgba(15, 159, 143, 0.04) 0 1px, transparent 1px 48px),
+    linear-gradient(180deg, #f8fbff 0%, #edf4fa 50%, #e6f0f6 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  font-family: var(--font-family-base);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-title);
+  letter-spacing: var(--tracking-tight);
+}

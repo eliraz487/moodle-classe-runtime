@@ -1,0 +1,388 @@
+@use "../../utilities/functions" as *;
+
+.moodle-guide {
+  display: grid;
+  gap: rem(14);
+  color: var(--ink-800);
+
+  &__empty {
+    padding: rem(28);
+  }
+
+  &__hero {
+    order: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: stretch;
+    gap: rem(14);
+    border: rem(1) solid rgba(29, 78, 216, 0.14);
+    border-radius: 8px;
+    padding: rem(18);
+    background:
+      linear-gradient(135deg, rgba(239, 246, 255, 0.98) 0%, rgba(240, 253, 250, 0.88) 100%);
+    box-shadow: 0 rem(10) rem(28) rgba(15, 23, 42, 0.06);
+  }
+
+  &__hero-copy {
+    display: grid;
+    align-content: center;
+    gap: rem(6);
+    min-width: 0;
+  }
+
+  &__hero-copy span {
+    color: var(--brand-700);
+    font-size: var(--text-label-md);
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__hero-copy h2 {
+    margin: 0;
+    color: var(--ink-900);
+    font-size: var(--text-title-lg);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-title);
+  }
+
+  &__hero-copy p {
+    margin: 0;
+    max-width: rem(720);
+    color: var(--ink-600);
+    font-size: var(--text-body-sm);
+    line-height: var(--line-height-body);
+  }
+
+  &__metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(rem(132), 1fr));
+    gap: rem(10);
+    min-width: min(rem(500), 100%);
+  }
+
+  &__metric {
+    display: flex;
+    align-items: center;
+    gap: rem(10);
+    min-height: rem(72);
+    border: rem(1) solid rgba(148, 163, 184, 0.22);
+    border-radius: 8px;
+    padding: rem(10);
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: inset 0 rem(1) 0 rgba(255, 255, 255, 0.9);
+  }
+
+  &__metric-icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 rem(34);
+    width: rem(34);
+    height: rem(34);
+    border-radius: 8px;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--brand-700);
+  }
+
+  &__metric--purple &__metric-icon {
+    background: rgba(124, 58, 237, 0.1);
+    color: #6d28d9;
+  }
+
+  &__metric--green &__metric-icon {
+    background: rgba(20, 184, 166, 0.12);
+    color: #0f766e;
+  }
+
+  &__metric--gold &__metric-icon {
+    background: rgba(245, 158, 11, 0.14);
+    color: #a16207;
+  }
+
+  &__metric strong,
+  &__metric span {
+    display: block;
+  }
+
+  &__metric strong {
+    color: var(--ink-900);
+    font-size: var(--text-title-sm);
+    line-height: var(--line-height-compact);
+  }
+
+  &__metric div > span {
+    margin-top: rem(2);
+    color: var(--ink-500);
+    font-size: var(--text-label-md);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  &__step.ant-card {
+    order: 3;
+    border: rem(1) solid rgba(29, 78, 216, 0.12);
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 rem(2) rem(8) rgba(15, 23, 42, 0.04);
+    overflow: hidden;
+  }
+
+  &__step--primary.ant-card {
+    order: 1;
+    border-color: rgba(20, 184, 166, 0.34);
+    background:
+      linear-gradient(180deg, rgba(240, 253, 250, 0.95) 0%, #fff 46%);
+    box-shadow: 0 rem(12) rem(32) rgba(15, 118, 110, 0.1);
+  }
+
+  &__step .ant-card-body {
+    display: grid;
+    gap: rem(12);
+    padding: rem(16);
+  }
+
+  &__step--primary .ant-card-body {
+    gap: rem(14);
+  }
+
+  &__step .ant-typography {
+    margin-bottom: 0;
+  }
+
+  &__step .ant-btn-primary {
+    border-color: transparent;
+    background: linear-gradient(122deg, var(--automation-accent), var(--automation-accent-2));
+    box-shadow: 0 rem(8) rem(16) rgba(29, 78, 216, 0.14);
+  }
+
+  &__step .ant-btn-primary:not(:disabled):hover {
+    border-color: transparent;
+    background: linear-gradient(122deg, #1e40af, var(--automation-accent));
+  }
+
+  &__step-title {
+    display: flex;
+    align-items: center;
+    gap: rem(9);
+    min-width: 0;
+    color: var(--brand-700);
+  }
+
+  &__step-title h5.ant-typography {
+    margin: 0;
+    color: var(--ink-900);
+    font-size: var(--text-title-sm);
+    line-height: var(--line-height-title);
+  }
+
+  &__step-index {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: rem(30);
+    height: rem(28);
+    border-radius: 8px;
+    padding: 0 rem(8);
+    background: var(--automation-chip-strong);
+    color: var(--automation-accent);
+    font-size: var(--text-label-md);
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__step--primary &__step-index {
+    background: rgba(20, 184, 166, 0.15);
+    color: #0f766e;
+  }
+
+  &__readiness {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: rem(8);
+  }
+
+  &__readiness-item {
+    display: flex;
+    align-items: center;
+    gap: rem(8);
+    min-width: 0;
+    border: rem(1) solid rgba(148, 163, 184, 0.22);
+    border-radius: 8px;
+    padding: rem(9) rem(10);
+    background: rgba(255, 255, 255, 0.82);
+    color: var(--ink-500);
+    font-size: var(--text-label-md);
+  }
+
+  &__readiness-item svg {
+    color: #94a3b8;
+    flex: 0 0 auto;
+  }
+
+  &__readiness-item span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__readiness-item strong {
+    margin-inline-start: auto;
+    color: var(--ink-700);
+    font-weight: var(--font-weight-bold);
+    white-space: nowrap;
+  }
+
+  &__readiness-item--ready {
+    border-color: rgba(20, 184, 166, 0.24);
+    background: rgba(240, 253, 250, 0.82);
+    color: #0f766e;
+  }
+
+  &__readiness-item--ready svg,
+  &__readiness-item--ready strong {
+    color: #0f766e;
+  }
+
+  &__fineprint {
+    color: var(--ink-500);
+    font-size: var(--text-label-md);
+  }
+
+  &__url-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: rem(10);
+    align-items: stretch;
+  }
+
+  &__url-row--secondary {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  &__url-field {
+    display: flex;
+    align-items: center;
+    gap: rem(8);
+    min-width: 0;
+    min-height: rem(44);
+    border: rem(1) solid rgba(29, 78, 216, 0.16);
+    border-radius: 8px;
+    padding: 0 rem(12);
+    background: #fff;
+    box-shadow: inset 0 rem(1) rem(2) rgba(15, 23, 42, 0.04);
+  }
+
+  &__url-field svg {
+    flex: 0 0 auto;
+    color: var(--ink-500);
+  }
+
+  &__url-field .ant-input {
+    border: 0;
+    box-shadow: none;
+    padding-inline: 0;
+    color: var(--ink-900);
+    font-size: var(--text-label-md);
+  }
+
+  &__url-field .ant-input:focus,
+  &__url-field .ant-input-focused {
+    box-shadow: none;
+  }
+
+  &__pages,
+  &__questions {
+    display: grid;
+    gap: rem(8);
+    max-height: 44vh;
+    overflow: auto;
+    padding-inline-end: rem(2);
+  }
+
+  &__page,
+  &__question,
+  &__summary-row {
+    border: rem(1) solid rgba(29, 78, 216, 0.1);
+    border-radius: 8px;
+    background: rgba(248, 251, 255, 0.86);
+    padding: rem(10);
+  }
+
+  &__page,
+  &__question {
+    display: grid;
+    gap: rem(8);
+  }
+
+  &__page-head {
+    width: 100%;
+    justify-content: flex-start;
+    gap: rem(8);
+  }
+
+  &__question-name {
+    color: var(--ink-700);
+    line-height: 1.6;
+  }
+
+  &__inline-empty {
+    border: rem(1) dashed rgba(29, 78, 216, 0.18);
+    border-radius: 8px;
+    padding: rem(14);
+    background: rgba(239, 246, 255, 0.72);
+    color: var(--ink-600);
+    font-size: var(--text-body-sm);
+  }
+
+  &__summary,
+  &__summary-pages {
+    display: grid;
+    gap: rem(8);
+  }
+
+  &__summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: rem(12);
+  }
+
+  &__summary-row span[dir="ltr"] {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: left;
+  }
+
+  &__footer-actions {
+    order: 4;
+    padding-top: rem(2);
+  }
+}
+
+@media (max-width: 1120px) {
+  .moodle-guide {
+    &__hero {
+      grid-template-columns: 1fr;
+    }
+
+    &__metrics {
+      min-width: 0;
+    }
+  }
+}
+
+@media (max-width: 760px) {
+  .moodle-guide {
+    &__hero {
+      padding: rem(14);
+    }
+
+    &__metrics,
+    &__readiness,
+    &__url-row,
+    &__url-row--secondary {
+      grid-template-columns: 1fr;
+    }
+
+    &__metric {
+      min-height: rem(62);
+    }
+  }
+}
