@@ -183,7 +183,7 @@ export function normalizeSafrutmmWorkTitle(title: string): string {
     .trim();
 }
 
-// Generated from https://www.classe.world/library/${LIBRARY_SLUG}/home-page using user p20.
+// Generated from the Classe library using an authorized account.
 export const SAFRUTMM_WORKS: readonly SafrutmmWork[] = [
 ${entries}
 ];
@@ -233,7 +233,7 @@ export function getSafrutmmWorkPlacementByTitle(title: string): SafrutmmWorkPlac
 
 async function main(): Promise<void> {
   const username = String(
-    process.env.SAFRUTMM_USERNAME ?? process.env.CLASSE_USERNAME ?? "p20",
+    process.env.SAFRUTMM_USERNAME ?? process.env.CLASSE_USERNAME ?? "",
   ).trim();
   const password = String(
     process.env.SAFRUTMM_PASSWORD ?? process.env.CLASSE_PASSWORD ?? "",

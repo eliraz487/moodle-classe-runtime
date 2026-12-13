@@ -24,7 +24,7 @@ export function normalizeSafrutmmWorkTitle(title: string): string {
     .trim();
 }
 
-// Generated from https://www.classe.world/library/safrutmm/home-page using user p20.
+// Generated from the Classe library using an authorized account.
 export const SAFRUTMM_WORKS: readonly SafrutmmWork[] = [
   {
     id: 4404,

@@ -70,7 +70,7 @@ async function addWorkToMyUnits(jwt: string, workId: number): Promise<AddToMyUni
 
 async function main(): Promise<void> {
   const username = String(
-    process.env.SAFRUTMM_USERNAME ?? process.env.CLASSE_USERNAME ?? "p20",
+    process.env.SAFRUTMM_USERNAME ?? process.env.CLASSE_USERNAME ?? "",
   ).trim();
   const password = String(
     process.env.SAFRUTMM_PASSWORD ?? process.env.CLASSE_PASSWORD ?? "",

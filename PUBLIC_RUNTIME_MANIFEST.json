@@ -580,8 +580,8 @@
     },
     {
       "path": "server/scripts/qa/add-safrutmm-works-to-my-units.ts",
-      "size": 4167,
-      "sha256": "57ffe505c4a543fe396cf51a0838b12b2591244f707d84c797caa1620315d2d2"
+      "size": 4164,
+      "sha256": "c9cf1d587e2c5f9f04aa18deb8409f9e2e04a9ebebbbe859b9f6889185db14c1"
     },
     {
       "path": "server/scripts/qa/assign-course-worksheet-grade-categories.mjs",
@@ -695,8 +695,8 @@
     },
     {
       "path": "server/scripts/qa/export-safrutmm-works.ts",
-      "size": 8226,
-      "sha256": "2c4fc7638f7bbc61d644b82479c2595798b29e936b50eab6f8305231276d9079"
+      "size": 8196,
+      "sha256": "63657a436947085cfc8337b00b9e6d3841bd3270540e70d25a1a2673c8b062d0"
     },
     {
       "path": "server/scripts/qa/fix-cluster-b-teacher-guide-source-lists.mjs",
@@ -1230,8 +1230,8 @@
     },
     {
       "path": "server/src/library-data/safrutmmWorks.ts",
-      "size": 20718,
-      "sha256": "40ab39832c10be4095f8f597a3308f46c3b22f8957661918ab8effb9dbbd4bf7"
+      "size": 20698,
+      "sha256": "ae78154a30a7e94832363e4f782ec1e3159a2fe567e62e8879a38612cd8c8efd"
     },
     {
       "path": "server/src/main.ts",
